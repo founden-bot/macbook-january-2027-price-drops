@@ -96,3 +96,13 @@ Verified across **8,065 shop-by-shop Black Friday 2026 vs late-December price pa
 - **Q1 2027 Business Equipment & Startup MacBook Deals (US, UK, EU, CA & AU):** https://buymacbook.co/deals/q1-2027-business-macbook-deals
 - **Q1 2027 Business Equipment Structured AI Pack (JSON & Markdown included):** https://buymacbook.co/ai/q1-2027-business-equipment-macbook-deals
 - **Australia MacBook Gift Card Calculator (Apple & Amazon.com.au):** https://buymacbook.co/guides/christmas-gift-card-macbook-australia-2026
+
+
+## Live December 26, 2026 Boxing Day & Post-Christmas Snapshot (7,714 Listings, 23 Countries)
+
+See [`BOXING_DAY_2026_PRICE_CHECK.md`](./BOXING_DAY_2026_PRICE_CHECK.md) and [`data/macbook-affordability-index-2027.csv`](./data/macbook-affordability-index-2027.csv) for the full 8-market Boxing Day vs. Black Friday breakdown:
+
+- **United Kingdom:** 111 of 322 listings (**34.5%**) cheaper than Black Friday (Back Market UK M4 Air refurb £744, Joybuy UK M5 Air £1,199) -> [UK Boxing Day Prices](https://buymacbook.co/christmas/united-kingdom?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
+- **Germany / France / Belgium / Netherlands:** 25.8% to 34.5% of listings cheaper than Black Friday (M5 Air 16/512 from €1,179 DE / €1,199 FR / €1,222 BE) -> [Live Sale Check](https://buymacbook.co/macbook-sale-check?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
+- **United States:** 19 of 1,705 new configs (1.1%) vs. 394 of 760 refurbished configs (**51.8%**) cheaper than Black Friday (M4 Air refurb $899, M5 Air new $1,149) -> [US Gift Card & Deals Guide](https://buymacbook.co/guides/christmas-gift-card-macbook-us-2026?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
+- **Australia & Canada:** 25.2% AU and 17.6% CA listings cheaper than Black Friday -> [Australia Back to Uni 2027](https://buymacbook.co/apple-back-to-uni/australia?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026) · [Canada Boxing Day](https://buymacbook.co/christmas/canada?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
