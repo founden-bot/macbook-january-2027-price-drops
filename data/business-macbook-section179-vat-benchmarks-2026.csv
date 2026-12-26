@@ -1,0 +1,6 @@
+country,currency,vat_reclaim_rule,deduction_rule,illustrative_sticker,illustrative_net_cost,assumed_rate,invoice_deadline,source_url
+United States,USD,0% (no federal VAT),Section 179 (100% Year 1),1599,1215,24% marginal bracket,2026-12-31,https://buymacbook.co/ai/section-179-year-end-business-macbook-writeoff-2026
+United Kingdom,GBP,20% VAT reclaim,Annual Investment Allowance (AIA),1599,999,25% Corp Tax,2026-12-31,https://buymacbook.co/deals/year-end-business-tax-writeoff-macbook
+Germany,EUR,19% MwSt Vorsteuer,Digital-AfA (1-year write-off),1599,940,30% rate,2026-12-31,https://buymacbook.co/deals/december-deals-germany
+Netherlands,EUR,21% BTW teruggaaf,Direct / KIA,1599,833,37% IB rate,2026-12-31,https://buymacbook.co/deals/december-deals-netherlands
+France,EUR,20% TVA deductible,Charge / Amortissement,1599,999,25% IS rate,2026-12-31,https://buymacbook.co/deals/december-deals-france
