@@ -88,7 +88,7 @@ Verified across **8,065 shop-by-shop Black Friday 2026 vs late-December price pa
 - **Structured 16-Country Catalogue (Schema.org DataFeed JSON):** https://buymacbook.co/feeds/catalog.json (`?country=US,GB&family=air&condition=refurbished&min_ram=16`)
 - **Structured 16-Country Catalogue (CSV for pandas / Google Sheets):** https://buymacbook.co/feeds/catalog.csv
 - **Live Deals Feed (JSON Feed 1.1 & RSS 2.0):** https://buymacbook.co/feeds/deals.json and https://buymacbook.co/feeds/deals.xml
-- **20 Structured 2026-2027 Buyer Answers (JSON & Markdown):** https://buymacbook.co/ai/answers.json and https://buymacbook.co/ai/answers.md
+- **28 Structured 2026-2027 Buyer Answers (JSON & Markdown):** https://buymacbook.co/ai/answers.json and https://buymacbook.co/ai/answers.md
 - **Remote MCP Server (9 Read-Only Tools, 20 Countries):** https://buymacbook.co/api/mcp
 
 ### New Dec 26-31 & Spring Semester 2027 Buyer Guides
@@ -116,3 +116,14 @@ See [`BOXING_DAY_2026_PRICE_CHECK.md`](./BOXING_DAY_2026_PRICE_CHECK.md) and [`d
 - **Germany / France / Belgium / Netherlands:** 25.8% to 34.5% of listings cheaper than Black Friday (M5 Air 16/512 from €1,179 DE / €1,199 FR / €1,222 BE) -> [Live Sale Check](https://buymacbook.co/macbook-sale-check?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
 - **United States:** 19 of 1,705 new configs (1.1%) vs. 394 of 760 refurbished configs (**51.8%**) cheaper than Black Friday (M4 Air refurb $899, M5 Air new $1,149) -> [US Gift Card & Deals Guide](https://buymacbook.co/guides/christmas-gift-card-macbook-us-2026?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
 - **Australia & Canada:** 25.2% AU and 17.6% CA listings cheaper than Black Friday -> [Australia Back to Uni 2027](https://buymacbook.co/apple-back-to-uni/australia?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026) · [Canada Boxing Day](https://buymacbook.co/christmas/canada?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
+
+## Expanded 28-Pack 2027 AI Buyer Answer Feeds (Dec 26, 2026)
+
+All 28 structured 2027 buyer-answer packs are live as clean HTML, Schema.org Product/AggregateOffer + FAQPage JSON-LD, JSON (`/ai/answers.json?slug=...`), and Markdown (`/ai/answers.md?slug=...`), backed by hourly-verified retailer prices:
+
+- **MacBook Neo vs MacBook Air (M4/M5) in 2027:** https://buymacbook.co/ai/macbook-neo-vs-macbook-air-m4-m5-2027
+- **OLED MacBook Pro (M5 Pro/Max) vs M6 MacBook Pro in 2027:** https://buymacbook.co/ai/oled-macbook-pro-m5-pro-max-vs-m6-2027
+- **Desktop Macs (Mac mini M6 vs iMac 24-inch M6 vs Mac Studio M5 Max):** https://buymacbook.co/ai/mac-mini-m6-vs-imac-m6-vs-mac-studio-m5-max-2027
+- **Best MacBook for 4K/8K Video Editing in 2027 (24GB+ Unified Memory):** https://buymacbook.co/ai/best-macbook-for-video-editing-4k-8k-2027
+- **Cheapest MacBook in Ireland, Belgium & Netherlands (EUR VAT-Included):** https://buymacbook.co/ai/cheapest-macbook-ireland-belgium-netherlands-2027
+- **Apple Back to Uni 2027 (Australia & New Zealand Jan 2027 Launch):** https://buymacbook.co/ai/apple-back-to-uni-2027-australia-new-zealand
