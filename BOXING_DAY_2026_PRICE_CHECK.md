@@ -1,5 +1,7 @@
 # Boxing Day 2026 & Post-Christmas MacBook Price Check: Where Prices Actually Beat Black Friday (US, UK, Canada, EU & Australia)
 
+![Boxing Day 2026 & Post-Christmas MacBook Price Check](./charts/boxing-day-2026-macbook-deals.png)
+
 Every December 26, retailers advertise "Boxing Day" and "After-Christmas" MacBook sales. To see which discounts are real and which ones simply reset above Black Friday, we compared **7,714 live MacBook, Mac mini, iMac, and Mac Studio listings across 23 countries** against the exact same shop's Black Friday low.
 
 The short answer for buyers holding a Christmas gift card, preparing for Winter/Spring Semester 2027, or budgeting a Q1 2027 business purchase: **Europe and the UK have the deepest Boxing Day price drops on both new and refurbished Macs, while US post-Christmas savings are concentrated in certified refurbished models and select M5 Air cuts.**
