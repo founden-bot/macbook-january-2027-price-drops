@@ -1,0 +1,259 @@
+market,currency,model_slug,chip,ram_gb,storage_gb,new_price,new_seller,refurb_price,refurb_seller,savings,savings_pct,verified_date
+AU,AUD,macbook-pro-16-m4-max,M4 Max,36,1024,5699,Harvey Norman,4759,OzMobiles,940.00,16.5,2026-12-26
+AU,AUD,macbook-air-15-m5,M5,16,512,2499,The Good Guys,2119,Apple Certified Refurbished,380.00,15.2,2026-12-26
+AU,AUD,macbook-pro-16-m5-pro,M5 Pro,48,1024,5699,Harvey Norman,4839,Apple Certified Refurbished,860.00,15.1,2026-12-26
+AU,AUD,macbook-air-13-m5,M5,16,1024,2549,The Good Guys,2169,Apple Certified Refurbished,380.00,14.9,2026-12-26
+AU,AUD,macbook-air-15-m5,M5,16,1024,2949,Harvey Norman,2509,Apple Certified Refurbished,440.00,14.9,2026-12-26
+AU,AUD,macbook-pro-16-m5-pro,M5 Pro,24,1024,4697,Harvey Norman,4007.99,Reebelo,689.01,14.7,2026-12-26
+AU,AUD,macbook-air-13-m5,M5,16,512,2099,JB Hi-Fi,1799,MacFixit,300.00,14.3,2026-12-26
+AU,AUD,macbook-neo-13-a18-pro,A18 Pro,8,256,989,Umart,849,MacFixit,140.00,14.2,2026-12-26
+AU,AUD,macbook-pro-14-m5-max,M5 Max,36,2048,6297,Harvey Norman,5429,Apple Certified Refurbished,868.00,13.8,2026-12-26
+AU,AUD,macbook-pro-16-m5-max,M5 Max,36,2048,6897,Harvey Norman,5949,Apple Certified Refurbished,948.00,13.7,2026-12-26
+AU,AUD,macbook-pro-14-m5,M5,16,1024,2999,Umart,2603.99,Reebelo,395.01,13.2,2026-12-26
+AU,AUD,macbook-pro-14-m4-pro,M4 Pro,24,1024,3999,Harvey Norman,3499,MacFixit,500.00,12.5,2026-12-25
+AU,AUD,macbook-pro-16-m4-max,M4 Max,48,1024,6499,Harvey Norman,5800,Back Market,699.00,10.8,2026-12-26
+AU,AUD,macbook-neo-13-a18-pro,A18 Pro,8,512,1169,Umart,1049,MacFixit,120.00,10.3,2026-12-26
+AU,AUD,macbook-pro-14-m5,M5,24,1024,3249,Umart,2999,MacFixit,250.00,7.7,2026-12-26
+AU,AUD,macbook-pro-16-m5-max,M5 Max,48,2048,7247,JB Hi-Fi,6769,OzMobiles,478.00,6.6,2026-12-26
+AU,AUD,mac-mini-m4,M4,16,256,1249,Umart,1199,MacFixit,50.00,4.0,2026-12-26
+BE,EUR,macbook-pro-14-m3,M3,8,1024,1999,bol,1129,refurbed,870.00,43.5,2026-12-26
+BE,EUR,imac-24-m4,M4,24,512,2189,Lab9,1695.99,refurbed,493.01,22.5,2026-12-26
+BE,EUR,macbook-pro-16-m5-pro,M5 Pro,24,1024,3079,Coolblue,2470,refurbed,609.00,19.8,2026-12-26
+BE,EUR,macbook-pro-14-m4,M4,16,512,1799,Alternate,1449,refurbed,350.00,19.5,2026-12-26
+BE,EUR,imac-24-m4,M4,24,1024,2569,Lab9,2089,Apple Certified Refurbished,480.00,18.7,2026-12-26
+BE,EUR,imac-24-m4,M4,16,256,1699,Lab9,1391.42,refurbed,307.58,18.1,2026-12-26
+BE,EUR,macbook-pro-16-m5-pro,M5 Pro,48,1024,3999,Coolblue,3299,Back Market,700.00,17.5,2026-12-26
+BE,EUR,macbook-pro-16-m5-max,M5 Max,48,2048,5111,Vanden Borre,4220,refurbed,891.00,17.4,2026-12-26
+BE,EUR,macbook-pro-14-m5,M5,24,1024,2429,Lab9,2059,Apple Certified Refurbished,370.00,15.2,2026-12-26
+BE,EUR,macbook-pro-14-m5,M5,32,1024,2599,Alternate,2249,Apple Certified Refurbished,350.00,13.5,2026-12-26
+BE,EUR,imac-24-m4,M4,16,512,1969,Lab9,1799,Apple Certified Refurbished,170.00,8.6,2026-12-26
+BE,EUR,macbook-pro-14-m5-pro,M5 Pro,24,2048,2950,2dehands,2708,refurbed,242.00,8.2,2026-12-26
+BE,EUR,macbook-pro-14-m5-pro,M5 Pro,24,1024,2629,Vanden Borre,2508,refurbed,121.00,4.6,2026-12-26
+CA,CAD,macbook-air-15-m5,M5,24,1024,2849,Jump+,2399.99,Experimax Canada,449.01,15.8,2026-12-26
+CA,CAD,macbook-pro-16-m5-pro,M5 Pro,48,1024,5099,Jump+,4329,Apple Certified Refurbished,770.00,15.1,2026-12-26
+CA,CAD,macbook-pro-16-m5-max,M5 Max,36,2048,5999,Jump+,5099,Apple Certified Refurbished,900.00,15.0,2026-12-26
+CA,CAD,macbook-air-15-m5,M5,16,1024,2549,Jump+,2169,Apple Certified Refurbished,380.00,14.9,2026-12-26
+CA,CAD,macbook-air-13-m5,M5,24,1024,2549,Jump+,2169,Apple Certified Refurbished,380.00,14.9,2026-12-26
+CA,CAD,macbook-pro-14-m5-pro,M5 Pro,24,1024,3399.99,Experimax Canada,2969,Apple Certified Refurbished,430.99,12.7,2026-12-26
+CA,CAD,macbook-pro-14-m5-pro,M5 Pro,24,2048,4249,Jump+,3819,Apple Certified Refurbished,430.00,10.1,2026-12-26
+DE,EUR,imac-24-m4,M4,24,512,2168.95,MacTrade,1499,Back Market,669.95,30.9,2026-12-26
+DE,EUR,macbook-air-13-m3,M3,16,256,1057.99,rebuy,789,Maconline,268.99,25.4,2026-12-26
+DE,EUR,macbook-pro-14-m3,M3,8,1024,1497,Expert,1129,refurbed,368.00,24.6,2026-12-26
+DE,EUR,macbook-air-13-m4,M4,16,512,1329,asgoodasnew,1007.99,Back Market,321.01,24.2,2026-12-26
+DE,EUR,macbook-air-13-m3,M3,16,512,1235,asgoodasnew,947.67,Back Market,287.33,23.3,2026-12-26
+DE,EUR,macbook-pro-14-m4-pro,M4 Pro,24,1024,2693,Alternate,2068,Back Market,625.00,23.2,2026-12-26
+DE,EUR,macbook-pro-14-m4,M4,16,512,1755,asgoodasnew,1354.23,Back Market,400.77,22.8,2026-12-26
+DE,EUR,imac-24-m4,M4,16,512,1946.75,MacTrade,1543.29,MediaMarkt (sold by buyZOXS),403.46,20.7,2026-12-26
+DE,EUR,macbook-pro-16-m5-max,M5 Max,48,2048,5149,MacTrade,4220,refurbed,929.00,18.0,2026-12-26
+DE,EUR,macbook-pro-16-m4-max,M4 Max,64,2048,5850,Alternate,4899,Back Market,951.00,16.3,2026-12-26
+DE,EUR,macbook-pro-16-m5-max,M5 Max,64,2048,5589,MacTrade,4739,Back Market,850.00,15.2,2026-12-26
+DE,EUR,macbook-pro-14-m4-pro,M4 Pro,24,512,2155,asgoodasnew,1869,Maconline,286.00,13.3,2026-12-26
+DE,EUR,macbook-pro-16-m5-pro,M5 Pro,24,1024,2839,asgoodasnew,2470,refurbed,369.00,13.0,2026-12-26
+DE,EUR,macbook-pro-16-m4-pro,M4 Pro,24,512,2389,asgoodasnew,2085,asgoodasnew,304.00,12.7,2026-12-26
+DE,EUR,macbook-pro-14-m5,M5,16,1024,1899,Coolblue,1675,asgoodasnew,224.00,11.8,2026-12-26
+DE,EUR,macbook-pro-16-m5-max,M5 Max,64,4096,6689,MacTrade,5949,Maconline,740.00,11.1,2026-12-26
+DE,EUR,macbook-air-13-m4,M4,16,256,1105,asgoodasnew,982.08,Back Market,122.92,11.1,2026-12-26
+DE,EUR,imac-24-m4,M4,32,2048,3239,MacTrade,2899,Apple Certified Refurbished,340.00,10.5,2026-12-26
+DE,EUR,macbook-pro-14-m5-max,M5 Max,36,2048,4018.85,MacTrade,3651.99,rebuy,366.86,9.1,2026-12-26
+DE,EUR,macbook-air-15-m5,M5,32,1024,2259,MacTrade,2063.99,rebuy,195.01,8.6,2026-12-26
+DE,EUR,macbook-pro-14-m5-pro,M5 Pro,64,2048,4415,MacTrade,4069,Apple Certified Refurbished,346.00,7.8,2026-12-26
+DE,EUR,macbook-air-13-m5,M5,24,2048,2299,MacTrade,2119,Maconline,180.00,7.8,2026-12-26
+DE,EUR,macbook-pro-16-m5-max,M5 Max,36,4096,5649,MacTrade,5209,Apple Certified Refurbished,440.00,7.8,2026-12-26
+DE,EUR,macbook-pro-16-m5-max,M5 Max,48,4096,6249,MacTrade,5769,Apple Certified Refurbished,480.00,7.7,2026-12-26
+DE,EUR,macbook-pro-14-m5-max,M5 Max,128,8192,10469,MacTrade,9749,Back Market,720.00,6.9,2026-12-26
+DE,EUR,macbook-pro-16-m5-pro,M5 Pro,24,2048,3599,MacTrade,3359,Apple Certified Refurbished,240.00,6.7,2026-12-26
+DE,EUR,macbook-neo-13-a18-pro,A18 Pro,8,512,769,Coolblue,719,Back Market,50.00,6.5,2026-12-26
+DE,EUR,macbook-air-13-m5,M5,32,1024,1969,MacTrade,1849,Apple Certified Refurbished,120.00,6.1,2026-12-26
+DE,EUR,macbook-pro-16-m5-max,M5 Max,64,8192,8889,MacTrade,8349,Back Market,540.00,6.1,2026-12-26
+DE,EUR,macbook-air-15-m5,M5,16,1024,1619,asgoodasnew,1522.99,refurbed,96.01,5.9,2026-12-26
+DE,EUR,macbook-pro-14-m5-pro,M5 Pro,24,1024,2471.99,rebuy,2360.99,rebuy,111.00,4.5,2026-12-26
+DE,EUR,mac-mini-m4-pro,M4 Pro,24,512,1515,asgoodasnew,1449,asgoodasnew,66.00,4.4,2026-12-26
+DE,EUR,macbook-pro-16-m5-pro,M5 Pro,48,1024,3591.65,MacTrade,3449,Apple Certified Refurbished,142.65,4.0,2026-12-26
+DE,EUR,macbook-air-13-m5,M5,24,1024,1575,asgoodasnew,1525,asgoodasnew,50.00,3.2,2026-12-26
+DE,EUR,macbook-neo-13-a18-pro,A18 Pro,8,256,699,Coolblue,677,Back Market,22.00,3.1,2026-12-26
+FR,EUR,mac-mini-m4,M4,16,2048,2159,LDLC,1319,asgoodasnew,840.00,38.9,2026-12-26
+FR,EUR,mac-mini-m4-pro,M4 Pro,24,1024,2559,LDLC,1848,Back Market,711.00,27.8,2026-12-26
+FR,EUR,macbook-air-13-m3,M3,16,512,1235,asgoodasnew,999.9,Slach,235.10,19.0,2026-12-26
+FR,EUR,macbook-pro-16-m5-pro,M5 Pro,64,2048,5052.98,LDLC,4289,Apple Certified Refurbished,763.98,15.1,2026-12-26
+FR,EUR,mac-mini-m4,M4,24,512,1389,Boulanger,1179,Apple Certified Refurbished,210.00,15.1,2026-12-26
+FR,EUR,macbook-air-15-m5,M5,24,2048,2799,LDLC,2379,Apple Certified Refurbished,420.00,15.0,2026-12-26
+FR,EUR,macbook-pro-16-m5-pro,M5 Pro,48,2048,4609,LDLC,3919,Apple Certified Refurbished,690.00,15.0,2026-12-26
+FR,EUR,macbook-pro-16-m5-pro,M5 Pro,24,2048,3949,LDLC,3359,Apple Certified Refurbished,590.00,14.9,2026-12-26
+FR,EUR,macbook-air-13-m5,M5,24,2048,2499,LDLC,2129,Apple Certified Refurbished,370.00,14.8,2026-12-26
+FR,EUR,imac-24-m4,M4,16,256,1499,Boulanger,1299.99,Boulanger,199.01,13.3,2026-12-26
+FR,EUR,macbook-pro-16-m4-pro,M4 Pro,24,512,2389,asgoodasnew,2085,asgoodasnew,304.00,12.7,2026-12-26
+FR,EUR,macbook-pro-14-m3,M3,8,1024,1280,Vinted,1129,refurbed,151.00,11.8,2026-12-26
+FR,EUR,mac-mini-m5-pro,M5 Pro,24,1024,2184,Alternate,1949,asgoodasnew,235.00,10.8,2026-12-26
+FR,EUR,macbook-pro-14-m4,M4,24,1024,2089.9,Vinted,1881.35,Back Market,208.55,10.0,2026-12-26
+FR,EUR,imac-24-m4,M4,24,256,1799,Boulanger,1619,Apple Certified Refurbished,180.00,10.0,2026-12-26
+FR,EUR,macbook-air-13-m4,M4,16,512,1195,Vinted,1077.99,Back Market,117.01,9.8,2026-12-26
+FR,EUR,mac-mini-m6,M6,32,1024,1913,Alternate,1735,asgoodasnew,178.00,9.3,2026-12-26
+FR,EUR,macbook-air-13-m3,M3,16,256,999,Vinted,909.9,Slach,89.10,8.9,2026-12-26
+FR,EUR,macbook-pro-16-m5-pro,M5 Pro,48,1024,3599,Boulanger,3299,Back Market,300.00,8.3,2026-12-26
+FR,EUR,macbook-pro-14-m5,M5,16,512,1523,Vinted,1399.99,Easy Cash,123.01,8.1,2026-12-26
+FR,EUR,imac-24-m4,M4,16,512,1699,Boulanger,1580,Back Market,119.00,7.0,2026-12-26
+FR,EUR,macbook-air-15-m4,M4,16,256,1099,Vinted,1029.99,Easy Cash,69.01,6.3,2026-12-26
+FR,EUR,macbook-pro-16-m5-max,M5 Max,48,2048,4899,Boulanger,4599,refurbed,300.00,6.1,2026-12-26
+FR,EUR,macbook-pro-16-m5-pro,M5 Pro,24,1024,2839,asgoodasnew,2679,Back Market,160.00,5.6,2026-12-26
+FR,EUR,mac-mini-m4-pro,M4 Pro,24,512,1515,asgoodasnew,1449,asgoodasnew,66.00,4.4,2026-12-26
+FR,EUR,macbook-pro-16-m5-max,M5 Max,36,2048,4499,Boulanger,4329,Apple Certified Refurbished,170.00,3.8,2026-12-26
+FR,EUR,macbook-pro-14-m4-max,M4 Max,36,1024,2899,Vinted,2799,Back Market,100.00,3.4,2026-12-26
+FR,EUR,macbook-air-13-m4,M4,16,256,900,Vinted,869.99,Easy Cash,30.01,3.3,2026-12-26
+FR,EUR,macbook-air-13-m5,M5,24,1024,1575,asgoodasnew,1525,asgoodasnew,50.00,3.2,2026-12-26
+FR,EUR,macbook-pro-14-m5-max,M5 Max,36,2048,4199,Boulanger,4069,Apple Certified Refurbished,130.00,3.1,2026-12-26
+GB,GBP,macbook-pro-16-m4-max,M4 Max,64,1024,3527.06,IT-Supplies,2499,Back Market,1028.06,29.1,2026-12-26
+GB,GBP,imac-24-m4,M4,16,256,1413.99,Back to the Office,1029,Tech Trade,384.99,27.2,2026-12-26
+GB,GBP,macbook-pro-16-m4-pro,M4 Pro,24,512,2299.99,Vinted,1690,Back Market,609.99,26.5,2026-12-26
+GB,GBP,imac-24-m3,M3,8,512,1117.22,IT-Supplies,825,Back Market,292.22,26.2,2026-12-26
+GB,GBP,macbook-pro-14-m5,M5,32,1024,2399,Very,1799,Back Market,600.00,25.0,2026-12-22
+GB,GBP,macbook-air-15-m3,M3,24,512,1599,Laptops Direct,1200,Back Market,399.00,25.0,2026-12-26
+GB,GBP,imac-24-m4,M4,24,512,1747.43,GamingKit,1349,Tech Trade,398.43,22.8,2026-12-26
+GB,GBP,macbook-pro-14-m4-pro,M4 Pro,48,2048,3196.1,IT-Supplies,2495,Hoxton Macs,701.10,21.9,2026-12-26
+GB,GBP,macbook-pro-14-m5-pro,M5 Pro,24,2048,2899,Joybuy,2325,MacFinder,574.00,19.8,2026-12-26
+GB,GBP,macbook-pro-14-m4-max,M4 Max,128,8192,7419.97,IT-Supplies,6095,Hoxton Macs,1324.97,17.9,2026-12-26
+GB,GBP,macbook-air-13-m4,M4,16,256,900,Vinted,744.15,Back Market,155.85,17.3,2026-12-26
+GB,GBP,macbook-pro-16-m4-max,M4 Max,48,1024,3334.03,PCHUB.UK,2795,Hoxton Macs,539.03,16.2,2026-12-26
+GB,GBP,macbook-pro-16-m5-pro,M5 Pro,48,1024,3599,Very,3059,Apple Certified Refurbished,540.00,15.0,2026-12-26
+GB,GBP,macbook-pro-16-m4-max,M4 Max,36,2048,3430.55,PCHUB.UK,2999,Stock Must Go,431.55,12.6,2026-12-26
+GB,GBP,macbook-pro-14-m4-pro,M4 Pro,24,2048,2146.66,PCHUB.UK,1888,Back Market,258.66,12.0,2026-12-26
+GB,GBP,macbook-pro-14-m5,M5,16,512,1500,Vinted,1345,MacFinder,155.00,10.3,2026-12-26
+GB,GBP,macbook-pro-16-m5-max,M5 Max,36,2048,3463.6,GamingKit,3129,Back Market,334.60,9.7,2026-12-26
+GB,GBP,macbook-pro-16-m4-max,M4 Max,48,2048,3591.41,IT-Supplies,3245,Hoxton Macs,346.41,9.6,2026-12-26
+GB,GBP,macbook-neo-13-a18-pro,A18 Pro,8,256,595.22,GamingKit,549,Currys,46.22,7.8,2026-12-26
+GB,GBP,imac-24-m4,M4,16,512,1460.69,PCHUB.UK,1359,Apple Certified Refurbished,101.69,7.0,2026-12-26
+GB,GBP,macbook-neo-13-a18-pro,A18 Pro,8,512,650,Vinted,623,Back Market,27.00,4.2,2026-12-26
+GB,GBP,macbook-air-15-m5,M5,16,512,1185.85,GamingKit,1145,Hoxton Macs,40.85,3.4,2026-12-26
+GB,GBP,macbook-air-15-m5,M5,16,1024,1421.65,GamingKit,1375,Hoxton Macs,46.65,3.3,2026-12-26
+IE,EUR,imac-24-m4,M4,24,512,2399.97,Laptops Direct,1565.52,Back Market,834.45,34.8,2026-12-26
+IE,EUR,imac-24-m4,M4,16,512,2249.97,Laptops Direct,1639,Apple Certified Refurbished,610.97,27.2,2026-12-26
+IE,EUR,macbook-air-15-m3,M3,24,512,1999.97,Laptops Direct,1468.99,refurbed,530.98,26.5,2026-12-26
+IE,EUR,macbook-pro-16-m5-pro,M5 Pro,24,1024,3249.97,Laptops Direct,2460,refurbed,789.97,24.3,2026-12-26
+IE,EUR,macbook-pro-14-m5-pro,M5 Pro,24,2048,3549,Currys,2708,refurbed,841.00,23.7,2026-12-26
+IE,EUR,macbook-air-13-m4,M4,16,512,1300,Vinted,1056.99,Back Market,243.01,18.7,2026-12-26
+IE,EUR,imac-24-m4,M4,16,256,1669.97,Laptops Direct,1392.89,refurbed,277.08,16.6,2026-12-26
+IE,EUR,macbook-pro-16-m5-max,M5 Max,36,2048,4899,Currys,4408,refurbed,491.00,10.0,2026-12-26
+IE,EUR,macbook-pro-16-m5-pro,M5 Pro,48,1024,3909,Currys,3529,Apple Certified Refurbished,380.00,9.7,2026-12-26
+IE,EUR,macbook-air-15-m5,M5,16,1024,2079,Currys,1934.99,refurbed,144.01,6.9,2026-12-26
+IE,EUR,mac-mini-m6,M6,16,512,1299,Currys,1211,refurbed,88.00,6.8,2026-12-26
+IE,EUR,macbook-air-13-m5,M5,24,1024,1999,Currys,1905.99,refurbed,93.01,4.7,2026-12-26
+NL,EUR,mac-mini-m4,M4,16,512,1139,MacBizz,888.99,refurbed,250.01,21.9,2026-12-26
+NL,EUR,macbook-pro-16-m5-pro,M5 Pro,24,1024,3089,bol,2470,refurbed,619.00,20.0,2026-12-26
+NL,EUR,macbook-pro-16-m5-max,M5 Max,48,2048,5229,bol,4220,refurbed,1009.00,19.3,2026-12-26
+NL,EUR,macbook-air-15-m4,M4,16,256,1399,Help mijn Mac,1179,Apple Certified Refurbished,220.00,15.7,2026-12-26
+NL,EUR,macbook-pro-14-m4,M4,16,1024,1949,iUsed,1649,Refurbished Amsterdam,300.00,15.4,2026-12-26
+NL,EUR,macbook-pro-14-m5-max,M5 Max,48,2048,5509,Coolblue,4799,Upgreatest,710.00,12.9,2026-12-26
+NL,EUR,macbook-air-13-m3,M3,16,512,1238.04,CAPS,1084.99,refurbed,153.05,12.4,2026-12-26
+NL,EUR,macbook-pro-14-m5-pro,M5 Pro,24,2048,2998.99,rebuy,2708,refurbed,290.99,9.7,2026-12-26
+NL,EUR,macbook-air-13-m5,M5,16,1024,1549,bol,1412.99,refurbed,136.01,8.8,2026-12-26
+NL,EUR,macbook-air-15-m5,M5,16,1024,1839,bol,1679,Mac Voor Minder,160.00,8.7,2026-12-26
+NL,EUR,macbook-air-15-m5,M5,16,512,1499,bol,1370,refurbed,129.00,8.6,2026-12-26
+NL,EUR,macbook-neo-13-a18-pro,A18 Pro,8,256,709,bol,649,Help mijn Mac,60.00,8.5,2026-12-26
+NL,EUR,macbook-pro-14-m5,M5,16,1024,2039,bol,1867.99,rebuy,171.01,8.4,2026-12-26
+NL,EUR,macbook-air-13-m5,M5,24,1024,1788,Upgreatest,1657.99,refurbed,130.01,7.3,2026-12-26
+NL,EUR,macbook-neo-13-a18-pro,A18 Pro,8,512,810,Joybuy,759,Apple Certified Refurbished,51.00,6.3,2026-12-26
+NL,EUR,macbook-air-13-m5,M5,24,512,1569.03,CAPS,1489,Apple Certified Refurbished,80.03,5.1,2026-12-26
+NL,EUR,mac-mini-m6,M6,24,256,1249,Online Mac Winkel,1199,Upgreatest,50.00,4.0,2026-12-26
+NL,EUR,mac-mini-m6,M6,16,512,1164,Upgreatest,1119,Mac Voor Minder,45.00,3.9,2026-12-26
+NL,EUR,macbook-air-13-m5,M5,16,512,1248,MediaMarkt,1199,iMac and More,49.00,3.9,2026-12-26
+NL,EUR,mac-mini-m5-pro,M5 Pro,24,512,1838.99,CAPS,1769,Upgreatest,69.99,3.8,2026-12-26
+NL,EUR,macbook-pro-14-m5-max,M5 Max,36,2048,4254.99,bol,4119,Apple Certified Refurbished,135.99,3.2,2026-12-26
+US,USD,imac-24-m4,M4,16,256,1519,Datavision,835,iPowerResale,684.00,45.0,2026-12-26
+US,USD,macbook-pro-14-m3,M3,8,512,1299,MelroseMAC,789.99,ItsWorthMore,509.01,39.2,2026-12-26
+US,USD,macbook-pro-16-m4-pro,M4 Pro,48,512,2899,MelroseMAC,1794,Back Market,1105.00,38.1,2026-12-26
+US,USD,mac-mini-m4,M4,24,1024,1599,MelroseMAC,999.95,Computer Overhauls,599.05,37.5,2026-12-26
+US,USD,macbook-air-15-m4,M4,16,256,1199,MelroseMAC,771.96,Wisetek Market,427.04,35.6,2026-12-26
+US,USD,macbook-pro-16-m4-max,M4 Max,36,1024,3499,MelroseMAC,2270.49,Wisetek Market,1228.51,35.1,2026-12-26
+US,USD,macbook-pro-14-m4-pro,M4 Pro,24,512,1999,MelroseMAC,1339.49,Wisetek Market,659.51,33.0,2026-12-26
+US,USD,macbook-air-15-m4,M4,24,2048,2199,MelroseMAC,1518,Back Market,681.00,31.0,2026-12-25
+US,USD,macbook-pro-16-m4-pro,M4 Pro,24,2048,3099,MelroseMAC,2149,iPowerResale,950.00,30.7,2026-12-26
+US,USD,macbook-pro-14-m4-max,M4 Max,36,2048,3599,MelroseMAC,2585,Back Market,1014.00,28.2,2026-12-25
+US,USD,macbook-air-13-m4,M4,24,2048,1999,MelroseMAC,1449,MacPro-LA,550.00,27.5,2026-12-26
+US,USD,macbook-air-15-m5,M5,16,1024,1619.99,Micro Center,1199.99,ItsWorthMore,420.00,25.9,2026-12-26
+US,USD,mac-mini-m4-pro,M4 Pro,24,2048,2399,MelroseMAC,1779,Back Market,620.00,25.8,2026-12-25
+US,USD,macbook-pro-14-m4-pro,M4 Pro,24,1024,2199,MelroseMAC,1637,Back Market,562.00,25.6,2026-12-26
+US,USD,macbook-pro-16-m5-max,M5 Max,48,2048,4959.99,Costco,3699.99,ItsWorthMore,1260.00,25.4,2026-12-26
+US,USD,macbook-air-15-m4,M4,16,1024,1599,MelroseMAC,1199,Back Market,400.00,25.0,2026-12-26
+US,USD,macbook-air-15-m4,M4,32,1024,1999,MelroseMAC,1499.99,ItsWorthMore,499.01,25.0,2026-12-26
+US,USD,macbook-air-15-m4,M4,16,512,1399,MelroseMAC,1049.99,ItsWorthMore,349.01,24.9,2026-12-26
+US,USD,macbook-pro-14-m4-max,M4 Max,36,1024,3199,MelroseMAC,2417,Back Market,782.00,24.4,2026-12-26
+US,USD,macbook-pro-16-m4-max,M4 Max,64,2048,4599,MelroseMAC,3499,Back Market,1100.00,23.9,2026-12-26
+US,USD,macbook-pro-14-m4-max,M4 Max,36,4096,4199,MelroseMAC,3236,Back Market,963.00,22.9,2026-12-25
+US,USD,macbook-air-13-m4,M4,24,512,1399,Mike's Tech Shop,1079.99,ItsWorthMore,319.01,22.8,2026-12-26
+US,USD,mac-mini-m4,M4,16,512,979,Datavision,759,Back Market,220.00,22.5,2026-12-26
+US,USD,macbook-pro-14-m4,M4,16,2048,2199,MelroseMAC,1708,Back Market,491.00,22.3,2026-12-25
+US,USD,macbook-air-15-m5,M5,24,1024,1799.99,Micro Center,1399.99,ItsWorthMore,400.00,22.2,2026-12-26
+US,USD,mac-mini-m4-pro,M4 Pro,24,1024,1899,MelroseMAC,1479,TekDeals,420.00,22.1,2026-12-26
+US,USD,macbook-pro-16-m4-pro,M4 Pro,48,1024,3099,MelroseMAC,2419,Back Market,680.00,21.9,2026-12-26
+US,USD,macbook-pro-14-m4,M4,24,2048,2399,MelroseMAC,1877,Back Market,522.00,21.8,2026-12-25
+US,USD,macbook-air-13-m4,M4,24,1024,1599,MelroseMAC,1249.99,ItsWorthMore,349.01,21.8,2026-12-26
+US,USD,macbook-pro-14-m4-pro,M4 Pro,48,1024,2599,MelroseMAC,2039.99,ItsWorthMore,559.01,21.5,2026-12-26
+US,USD,macbook-air-15-m4,M4,24,512,1399,iPowerResale,1099.99,ItsWorthMore,299.01,21.4,2026-12-26
+US,USD,mac-mini-m4,M4,24,2048,1999,MelroseMAC,1573,Back Market,426.00,21.3,2026-12-24
+US,USD,macbook-pro-16-m4-pro,M4 Pro,24,1024,2699,MelroseMAC,2129,Back Market,570.00,21.1,2026-12-25
+US,USD,macbook-air-15-m4,M4,32,2048,2399,MelroseMAC,1899,Back Market,500.00,20.8,2026-12-26
+US,USD,macbook-pro-14-m4-pro,M4 Pro,48,512,2399,MelroseMAC,1899,Back Market,500.00,20.8,2026-12-26
+US,USD,macbook-air-15-m5,M5,32,2048,2569,Expercom,2049.99,ItsWorthMore,519.01,20.2,2026-12-26
+US,USD,imac-24-m4,M4,16,512,1704,Datavision,1359,Apple Certified Refurbished,345.00,20.2,2026-12-26
+US,USD,macbook-pro-16-m5-pro,M5 Pro,64,2048,4499,MelroseMAC,3600,Back Market,899.00,20.0,2026-12-25
+US,USD,macbook-air-15-m4,M4,16,2048,1999,MelroseMAC,1599,Back Market,400.00,20.0,2026-12-26
+US,USD,macbook-pro-16-m5-pro,M5 Pro,24,1024,2599.99,Micro Center,2079.99,ItsWorthMore,520.00,20.0,2026-12-26
+US,USD,macbook-pro-14-m5,M5,24,1024,2199,Mike's Tech Shop,1767,Back Market,432.00,19.6,2026-12-26
+US,USD,macbook-air-15-m4,M4,32,512,1799,MelroseMAC,1449,MacPro-LA,350.00,19.5,2026-12-26
+US,USD,imac-24-m4,M4,24,512,1894,Datavision,1529,Apple Certified Refurbished,365.00,19.3,2026-12-26
+US,USD,macbook-air-15-m5,M5,16,512,1349.99,Micro Center,1099,iPowerResale,250.99,18.6,2026-12-26
+US,USD,macbook-air-13-m5,M5,16,1024,1399,MacPro-LA,1149.99,ItsWorthMore,249.01,17.8,2026-12-26
+US,USD,macbook-pro-14-m5,M5,32,4096,3099,MelroseMAC,2551,Back Market,548.00,17.7,2026-12-26
+US,USD,macbook-pro-14-m4,M4,24,1024,1899,MelroseMAC,1576,Back Market,323.00,17.0,2026-12-25
+US,USD,macbook-pro-14-m5-max,M5 Max,64,4096,6099,Mike's Tech Shop,5069,Back Market,1030.00,16.9,2026-12-25
+US,USD,macbook-air-13-m4,M4,16,512,1199,MelroseMAC,999,Back Market,200.00,16.7,2026-12-26
+US,USD,macbook-air-13-m4,M4,32,1024,1799,MelroseMAC,1499.99,ItsWorthMore,299.01,16.6,2026-12-26
+US,USD,macbook-pro-14-m5-pro,M5 Pro,48,2048,3599,Mike's Tech Shop,2999.95,Computer Overhauls,599.05,16.6,2026-12-26
+US,USD,macbook-pro-14-m4,M4,32,512,1999,MelroseMAC,1672,Back Market,327.00,16.4,2026-12-25
+US,USD,macbook-air-15-m5,M5,24,512,1609,Datavision,1349.99,ItsWorthMore,259.01,16.1,2026-12-26
+US,USD,macbook-pro-16-m4-max,M4 Max,64,1024,4199,MelroseMAC,3532.99,Back Market,666.01,15.9,2026-12-26
+US,USD,macbook-pro-16-m4-max,M4 Max,36,2048,3899,MelroseMAC,3282.71,Back Market,616.29,15.8,2026-12-26
+US,USD,macbook-neo-13-a18-pro,A18 Pro,8,256,629,Walmart,529.95,Computer Overhauls,99.05,15.7,2026-12-26
+US,USD,macbook-pro-16-m4-pro,M4 Pro,24,512,1949,iPowerResale,1649,iPowerResale,300.00,15.4,2026-12-26
+US,USD,macbook-air-15-m4,M4,24,1024,1799,MelroseMAC,1525,Back Market,274.00,15.2,2026-12-26
+US,USD,macbook-air-15-m5,M5,32,1024,1979.99,Micro Center,1679.99,ItsWorthMore,300.00,15.2,2026-12-26
+US,USD,macbook-air-13-m5,M5,24,1024,1529.99,Micro Center,1299.99,ItsWorthMore,230.00,15.0,2026-12-26
+US,USD,macbook-pro-14-m4,M4,16,512,1499,MelroseMAC,1274.95,Computer Overhauls,224.05,14.9,2026-12-26
+US,USD,macbook-pro-16-m4-max,M4 Max,48,2048,4399,MelroseMAC,3750.08,Back Market,648.92,14.8,2026-12-25
+US,USD,macbook-pro-16-m5-max,M5 Max,36,2048,3899.99,Costco,3329.99,ItsWorthMore,570.00,14.6,2026-12-26
+US,USD,macbook-pro-16-m4-max,M4 Max,64,4096,5199,MelroseMAC,4462.27,Back Market,736.73,14.2,2026-12-26
+US,USD,macbook-pro-14-m4-max,M4 Max,64,4096,4899,MelroseMAC,4206.33,Back Market,692.67,14.1,2026-12-26
+US,USD,macbook-pro-14-m4-max,M4 Max,64,1024,3899,MelroseMAC,3349.95,Computer Overhauls,549.05,14.1,2026-12-26
+US,USD,macbook-pro-16-m4-pro,M4 Pro,48,2048,3499,MelroseMAC,3008,Back Market,491.00,14.0,2026-12-26
+US,USD,macbook-pro-14-m4,M4,16,1024,1699,MelroseMAC,1466,Back Market,233.00,13.7,2026-12-26
+US,USD,macbook-pro-14-m5-pro,M5 Pro,24,1024,2199.99,Micro Center,1899,Techable,300.99,13.7,2026-12-26
+US,USD,macbook-pro-16-m5-pro,M5 Pro,48,1024,3299.99,Micro Center,2849,ItsWorthMore,450.99,13.7,2026-12-26
+US,USD,macbook-air-13-m5,M5,16,512,1099,Walmart (sold by Datavision Computer Video),949.95,Computer Overhauls,149.05,13.6,2026-12-26
+US,USD,macbook-pro-14-m4-pro,M4 Pro,48,2048,2999,MelroseMAC,2599,Back Market,400.00,13.3,2026-12-26
+US,USD,macbook-pro-16-m4-max,M4 Max,36,4096,4499,MelroseMAC,3905.93,Back Market,593.07,13.2,2026-12-26
+US,USD,macbook-pro-16-m5-max,M5 Max,64,2048,4999.99,Micro Center,4349.99,ItsWorthMore,650.00,13.0,2026-12-26
+US,USD,macbook-pro-14-m5,M5,32,1024,2119,MelroseMAC,1849,Back Market,270.00,12.7,2026-12-26
+US,USD,macbook-pro-16-m4-max,M4 Max,48,1024,3999,MelroseMAC,3499,Back Market,500.00,12.5,2026-12-26
+US,USD,macbook-air-13-m5,M5,24,512,1424,Datavision,1259.99,ItsWorthMore,164.01,11.5,2026-12-26
+US,USD,macbook-air-13-m5,M5,16,2048,1999,Expercom,1779,Apple Certified Refurbished,220.00,11.0,2026-12-26
+US,USD,macbook-air-13-m5,M5,32,2048,2379,Expercom,2119,Apple Certified Refurbished,260.00,10.9,2026-12-26
+US,USD,macbook-air-15-m5,M5,16,4096,3139,Expercom,2799,Apple Certified Refurbished,340.00,10.8,2026-12-26
+US,USD,macbook-air-15-m4,M4,24,256,1399,MelroseMAC,1249,Back Market,150.00,10.7,2026-12-25
+US,USD,macbook-pro-16-m4-max,M4 Max,128,8192,7199,MelroseMAC,6449.99,ItsWorthMore,749.01,10.4,2026-12-26
+US,USD,macbook-pro-16-m5-pro,M5 Pro,64,1024,3999,Mike's Tech Shop,3599.99,ItsWorthMore,399.01,10.0,2026-12-26
+US,USD,macbook-air-13-m4,M4,16,256,999,MelroseMAC,899,Walmart (sold by LTechMart),100.00,10.0,2026-12-26
+US,USD,macbook-pro-14-m5,M5,16,1024,1719,MelroseMAC,1549,Quick Ship Electronics,170.00,9.9,2026-12-26
+US,USD,macbook-neo-13-a18-pro,A18 Pro,8,512,719.99,Costco,649.95,Computer Overhauls,70.04,9.7,2026-12-26
+US,USD,macbook-pro-14-m4-max,M4 Max,48,2048,4099,MelroseMAC,3705.57,Back Market,393.43,9.6,2026-12-25
+US,USD,macbook-pro-14-m4-max,M4 Max,64,2048,4299,MelroseMAC,3899,Back Market,400.00,9.3,2026-12-26
+US,USD,macbook-pro-16-m4-max,M4 Max,48,4096,4999,MelroseMAC,4562.43,Back Market,436.57,8.7,2026-12-26
+US,USD,macbook-air-13-m5,M5,32,1024,1799.99,Micro Center,1649.99,ItsWorthMore,150.00,8.3,2026-12-26
+US,USD,macbook-pro-14-m5-max,M5 Max,64,2048,4794,Datavision,4399,Back Market,395.00,8.2,2026-12-25
+US,USD,macbook-pro-14-m4-pro,M4 Pro,24,2048,2599,MelroseMAC,2399,Back Market,200.00,7.7,2026-12-26
+US,USD,macbook-pro-14-m4-max,M4 Max,48,1024,3699,MelroseMAC,3416.24,Back Market,282.76,7.6,2026-12-25
+US,USD,macbook-air-15-m5,M5,32,4096,3519,Expercom,3249.99,ItsWorthMore,269.01,7.6,2026-12-26
+US,USD,mac-mini-m4-pro,M4 Pro,48,2048,2999,MelroseMAC,2799,MacPro-LA,200.00,6.7,2026-12-26
+US,USD,macbook-pro-16-m5-max,M5 Max,128,2048,6399.99,Micro Center,6099.99,ItsWorthMore,300.00,4.7,2026-12-26
+US,USD,macbook-pro-14-m4,M4,32,1024,2199,MelroseMAC,2099,Back Market,100.00,4.5,2026-12-26
+US,USD,macbook-pro-14-m5-max,M5 Max,36,2048,3599.99,Costco,3445,Back Market,154.99,4.3,2026-12-26
+US,USD,macbook-pro-14-m6,M6,24,1024,2089,Abt,2014.95,Computer Overhauls,74.05,3.5,2026-12-26
+US,USD,macbook-pro-14-m5,M5,16,4096,2699,MelroseMAC,2609,Back Market,90.00,3.3,2026-12-25
