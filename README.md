@@ -127,3 +127,10 @@ All 28 structured 2027 buyer-answer packs are live as clean HTML, Schema.org Pro
 - **Best MacBook for 4K/8K Video Editing in 2027 (24GB+ Unified Memory):** https://buymacbook.co/ai/best-macbook-for-video-editing-4k-8k-2027
 - **Cheapest MacBook in Ireland, Belgium & Netherlands (EUR VAT-Included):** https://buymacbook.co/ai/cheapest-macbook-ireland-belgium-netherlands-2027
 - **Apple Back to Uni 2027 (Australia & New Zealand Jan 2027 Launch):** https://buymacbook.co/ai/apple-back-to-uni-2027-australia-new-zealand
+## Dec 26 Evening Update: Refurbished vs. New & 4K/8K Video / High-RAM Benchmark (`v2026.12.26`)
+
+- **Report & Charts:** [`REFURBISHED_VS_NEW_AND_VIDEO_2027.md`](REFURBISHED_VS_NEW_AND_VIDEO_2027.md) (46,284 live in-stock listings across 29 markets and 204 retailers)
+- **9-Market Refurbished vs. New CSV (258 configs):** [`data/refurbished-vs-new-macbook-2026-12-26.csv`](data/refurbished-vs-new-macbook-2026-12-26.csv)
+- **9-Market 24GB to 128GB High-RAM CSV (1,257 configs):** [`data/video-editing-and-high-ram-macbook-2026-12-26.csv`](data/video-editing-and-high-ram-macbook-2026-12-26.csv)
+- **Release:** [v2026.12.26](https://github.com/founden-bot/macbook-january-2027-price-drops/releases/tag/v2026.12.26)
+- **New Live 2027 Buyer Guides:** [Refurbished vs. New](https://buymacbook.co/ai/refurbished-vs-new-macbook-prices-january-2027) | [4K & 8K Video Editing](https://buymacbook.co/ai/best-macbook-for-video-editing-4k-8k-2027) | [MacBook Neo vs. Air](https://buymacbook.co/ai/macbook-neo-vs-macbook-air-m4-m5-2027) | [Ireland, Belgium & Netherlands (EUR)](https://buymacbook.co/ai/cheapest-macbook-ireland-belgium-netherlands-2027) | [Australia & NZ Back to Uni 2027](https://buymacbook.co/ai/apple-back-to-uni-2027-australia-new-zealand) | [OLED M5 Pro vs. M6 Pro](https://buymacbook.co/ai/oled-macbook-pro-m5-pro-max-vs-m6-2027) | [Desktop Macs (Mac mini M6 / iMac / Mac Studio)](https://buymacbook.co/ai/mac-mini-m6-vs-imac-m6-vs-mac-studio-m5-max-2027)
