@@ -69,3 +69,20 @@ Each data pack below updates automatically from live retailer stock feeds:
 Cite as: BuyMacbook.co, "Post-Christmas & January 2027 MacBook Price-Drop & Refurbished Deal Dataset" (https://buymacbook.co/ai), verified 2026-12-26.
 
 Some of the links on BuyMacbook.co are from our partners. We might earn a commission if you click one.
+
+## Dec 26, 2026 Update: Live Structured Feeds, Boxing Day, Section 179 & Spring Semester 2027
+
+Verified across **8,065 shop-by-shop Black Friday 2026 vs late-December price pairs in 23 countries**: **2,224 (27.6%) are cheaper today than Black Friday** and **3,254 (40.3%) match Black Friday** (67.9% at or below Black Friday).
+
+### Live Hourly Machine Feeds (No API Key Required, CC BY 4.0)
+- **Structured 16-Country Catalogue (Schema.org DataFeed JSON):** https://buymacbook.co/feeds/catalog.json (`?country=US,GB&family=air&condition=refurbished&min_ram=16`)
+- **Structured 16-Country Catalogue (CSV for pandas / Google Sheets):** https://buymacbook.co/feeds/catalog.csv
+- **Live Deals Feed (JSON Feed 1.1 & RSS 2.0):** https://buymacbook.co/feeds/deals.json and https://buymacbook.co/feeds/deals.xml
+- **20 Structured 2026-2027 Buyer Answers (JSON & Markdown):** https://buymacbook.co/ai/answers.json and https://buymacbook.co/ai/answers.md
+- **Remote MCP Server (9 Read-Only Tools, 20 Countries):** https://buymacbook.co/api/mcp
+
+### New Dec 26-31 & Spring Semester 2027 Buyer Guides
+- **Boxing Day 2026 Multi-Market Deals (UK, CA, AU, IE, US):** https://buymacbook.co/ai/boxing-day-2026-macbook-deals-uk-canada-australia-us
+- **Section 179 & Year-End Business Tax/VAT Write-Off (Before Dec 31):** https://buymacbook.co/ai/section-179-year-end-business-macbook-writeoff-2026
+- **Spending an Amazon or Apple Gift Card on a MacBook (US, UK, CA):** https://buymacbook.co/ai/spending-christmas-gift-card-on-macbook-2026
+- **Spring Semester 2027 Student MacBook Deals (No .edu ID Needed):** https://buymacbook.co/ai/spring-semester-2027-student-macbook-deals
