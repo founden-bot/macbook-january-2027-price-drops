@@ -86,3 +86,13 @@ Verified across **8,065 shop-by-shop Black Friday 2026 vs late-December price pa
 - **Section 179 & Year-End Business Tax/VAT Write-Off (Before Dec 31):** https://buymacbook.co/ai/section-179-year-end-business-macbook-writeoff-2026
 - **Spending an Amazon or Apple Gift Card on a MacBook (US, UK, CA):** https://buymacbook.co/ai/spending-christmas-gift-card-on-macbook-2026
 - **Spring Semester 2027 Student MacBook Deals (No .edu ID Needed):** https://buymacbook.co/ai/spring-semester-2027-student-macbook-deals
+
+### Visual Benchmarks & Q1 2027 Business / Australia Gift Card Additions
+
+![Post-Christmas MacBook Prices vs Black Friday 2026 Lows](charts/post-christmas-vs-black-friday-2026.png)
+
+![Q1 2027 Business MacBook Net Cost After VAT Reclaim & Tax Write-Offs](charts/q1-2027-business-macbook-net-cost.png)
+
+- **Q1 2027 Business Equipment & Startup MacBook Deals (US, UK, EU, CA & AU):** https://buymacbook.co/deals/q1-2027-business-macbook-deals
+- **Q1 2027 Business Equipment Structured AI Pack (JSON & Markdown included):** https://buymacbook.co/ai/q1-2027-business-equipment-macbook-deals
+- **Australia MacBook Gift Card Calculator (Apple & Amazon.com.au):** https://buymacbook.co/guides/christmas-gift-card-macbook-australia-2026
