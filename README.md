@@ -1,5 +1,14 @@
 # Post-Christmas & January 2027 MacBook Price-Drop & Refurbished Deal Dataset
 
+## Dec 26, 2026 Update: High-RAM MacBook Pro (24GB-64GB) Section 179 & Local AI Benchmark (7 Markets, 1,035 Configs)
+
+- **Full Benchmark & US/UK/EU/CA/AU Tables:** [HIGH_RAM_MACBOOK_PRO_SECTION_179_2026.md](./HIGH_RAM_MACBOOK_PRO_SECTION_179_2026.md)
+- **Open CC BY 4.0 CSV (1,035 verified Dec 26 M4/M5/M6 Pro & Air configs):** [data/macbook-pro-m4-m5-7markets-2026-12-26.csv](./data/macbook-pro-m4-m5-7markets-2026-12-26.csv)
+- **Headline finding:** Certified refurbished 48GB MacBook Pro 16" (M4 Pro, 512GB) hits **$1,794 ($37.4/GB unified memory, ~$1,363 net after 24% US Section 179 before Dec 31)**, undercutting 24GB ($55.8/GB) by 33%.
+- **Charts:** [US High-RAM Section 179 & $/GB](./charts/sec179-mbp-ram-2026.png) · [7-Market Boxing Day Pro vs M5 Air](./charts/boxing-day-7market-pro-2026.png)
+- **Live Boards:** [US Year-End Section 179](https://buymacbook.co/deals/year-end-business-tax-writeoff-macbook) · [Q1 2027 Business Fleet](https://buymacbook.co/deals/q1-2027-business-macbook-deals) · [Boxing Day 7-Market Deals](https://buymacbook.co/deals/boxing-day-macbook-deals) · [Gift-Card Calculators (US/UK/CA/AU)](https://buymacbook.co/guides/christmas-gift-card-macbook-us-2026)
+
+
 Verified snapshot date: **2026-12-26** | Live hourly tracker: [BuyMacbook.co](https://buymacbook.co) | License: **CC BY 4.0**
 
 Open, machine-readable dataset comparing live post-Christmas and January 2027 in-stock MacBook prices against recorded Black Friday 2026 lows across the United States, United Kingdom, Canada, Germany, France, Netherlands, Belgium, Australia, Spain, and Italy.
