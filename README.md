@@ -1,6 +1,36 @@
-# Post-Christmas & January 2027 MacBook Price-Drop & Refurbished Deal Dataset
+# MacBook prices, January 2027: what a new MacBook costs in 16 countries, and how prices moved since Black Friday
 
-> Correction, 27 December 2026: a UK shop's prices were found to leave out VAT. Its rows were removed and the UK figures restated.
+## Cheapest new MacBook and MacBook Air today, by country (27 December 2026)
+
+The lowest price of a new one at the shops BuyMacbook.co reads in each country, Apple's own store included. Amazon's own prices are not in this table. Prices change daily: the page in the last column has the current one.
+
+| Country | Cheapest new MacBook | Cheapest new MacBook Air | Today's prices |
+| --- | --- | --- | --- |
+| United States | $629, MacBook Neo 13-inch 8GB / 256GB, Walmart | $999, MacBook Air 13-inch (M4) 16GB / 256GB, MelroseMAC | [United States](https://buymacbook.co/mac) |
+| United Kingdom | £599.99, MacBook Neo 13-inch 8GB / 256GB, Ebuyer | £963.25, MacBook Air 13-inch (M4) 16GB / 256GB, IT-Supplies | [United Kingdom](https://buymacbook.co/macbook-price-by-country/united-kingdom) |
+| Canada | CA$819.99, MacBook Neo 13-inch 8GB / 256GB, openbox.ca | CA$1,549.99, MacBook Air 13-inch (M5) 16GB / 512GB, openbox.ca | [Canada](https://buymacbook.co/macbook-price-by-country/canada) |
+| Australia | A$989, MacBook Neo 13-inch 8GB / 256GB, Umart | A$2,099, MacBook Air 13-inch (M5) 16GB / 512GB, Harvey Norman | [Australia](https://buymacbook.co/macbook-price-by-country/australia) |
+| Ireland | €799, MacBook Neo 13-inch 8GB / 256GB, Currys | €1,449, MacBook Air 13-inch (M5) 16GB / 512GB, Currys | [Ireland](https://buymacbook.co/macbook-price-by-country/ireland) |
+| New Zealand | NZ$1,227, MacBook Neo 13-inch 8GB / 256GB, Noel Leeming | NZ$2,348, MacBook Air 13-inch (M5) 16GB / 512GB, Noel Leeming | [New Zealand](https://buymacbook.co/macbook-price-by-country/new-zealand) |
+| Germany | €699, MacBook Neo 13-inch 8GB / 256GB, Coolblue | €1,105, MacBook Air 13-inch (M4) 16GB / 256GB, asgoodasnew | [Germany](https://buymacbook.co/macbook-price-by-country/germany) |
+| France | €725, MacBook Neo 13-inch 8GB / 256GB, asgoodasnew | €1,105, MacBook Air 13-inch (M4) 16GB / 256GB, asgoodasnew | [France](https://buymacbook.co/macbook-price-by-country/france) |
+| Netherlands | €709, MacBook Neo 13-inch 8GB / 256GB, bol | €1,248, MacBook Air 13-inch (M5) 16GB / 512GB, MediaMarkt | [Netherlands](https://buymacbook.co/macbook-price-by-country/netherlands) |
+| Belgium | €709, MacBook Neo 13-inch 8GB / 256GB, bol | €1,222, MacBook Air 13-inch (M5) 16GB / 512GB, Vanden Borre | [Belgium](https://buymacbook.co/macbook-price-by-country/belgium) |
+| Spain | €699, MacBook Neo 13-inch 8GB / 256GB, MediaMarkt | €1,105, MacBook Air 13-inch (M4) 16GB / 256GB, asgoodasnew | [Spain](https://buymacbook.co/macbook-price-by-country/spain) |
+| Italy | €719, MacBook Neo 13-inch 8GB / 256GB, ePRICE | €1,105, MacBook Air 13-inch (M4) 16GB / 256GB, asgoodasnew | [Italy](https://buymacbook.co/macbook-price-by-country/italy) |
+| Austria | €730.33, MacBook Neo 13-inch 8GB / 256GB, MacTrade | €1,236.96, MacBook Air 13-inch (M5) 16GB / 512GB, MacTrade | [Austria](https://buymacbook.co/macbook-price-by-country/austria) |
+| Switzerland | CHF 594, MacBook Neo 13-inch 8GB / 256GB, MediaMarkt | CHF 1,095, MacBook Air 13-inch (M5) 16GB / 512GB, Alternate | [Switzerland](https://buymacbook.co/macbook-price-by-country/switzerland) |
+| Singapore | SGD 979, MacBook Neo 13-inch 8GB / 256GB, Courts | SGD 1,849, MacBook Air 13-inch (M5) 16GB / 512GB, Courts | [Singapore](https://buymacbook.co/macbook-price-by-country/singapore) |
+| India | ₹70,990, MacBook Neo 13-inch 8GB / 256GB, Vijay Sales | ₹133,490, MacBook Air 13-inch (M5) 16GB / 512GB, Vijay Sales | [India](https://buymacbook.co/macbook-price-by-country/india) |
+
+**Buying for a business, as a student or with a gift card**
+
+- For a business, new MacBooks without VAT beside the same Mac second-hand: [United Kingdom](https://buymacbook.co/for/business/united-kingdom), [Ireland](https://buymacbook.co/for/business/ireland), [Germany](https://buymacbook.co/for/business/germany), [France](https://buymacbook.co/for/business/france), [Netherlands](https://buymacbook.co/for/business/netherlands), [Belgium](https://buymacbook.co/for/business/belgium)
+- Apple's student price beside the shops' prices: [United Kingdom](https://buymacbook.co/for/students/united-kingdom), [Canada](https://buymacbook.co/for/students/canada), [Australia](https://buymacbook.co/for/students/australia), [Ireland](https://buymacbook.co/for/students/ireland), [New Zealand](https://buymacbook.co/for/students/new-zealand), [United States](https://buymacbook.co/student-discount)
+- What an Apple or Amazon gift card covers: [United States](https://buymacbook.co/guides/christmas-gift-card-macbook-us-2026), [United Kingdom](https://buymacbook.co/guides/christmas-gift-card-macbook-uk-2026), [Canada](https://buymacbook.co/guides/christmas-gift-card-macbook-canada-2026), [Australia](https://buymacbook.co/guides/christmas-gift-card-macbook-australia-2026)
+- January sales: [United States](https://buymacbook.co/for/january-sales/united-states), [United Kingdom](https://buymacbook.co/for/january-sales/united-kingdom), [Canada](https://buymacbook.co/for/january-sales/canada), [Australia](https://buymacbook.co/for/january-sales/australia), [Ireland](https://buymacbook.co/for/january-sales/ireland)
+
+> Corrections, 27 December 2026. A UK shop's prices were found to leave out VAT: its rows were removed and the UK figures restated. The table of lowest prices that stood here named some shops that were not the cheapest (the United States, Canada, Australia, France, the Netherlands and Italy among them): the table above replaces it.
 
 ## Dec 27 to 31, 2026 Update: Mac Studio, High-RAM Pro & EU/UK VAT + US Section 179 Benchmark (14 Markets, 1,653 Configs)
 
@@ -48,37 +78,22 @@ Across 7 major markets tracked live on BuyMacbook.co, **1,053 of 2,811 exact Mac
 | Canada | 128 | **37 (28.9%)** | 60 | 31 | [CA vs Black Friday](https://buymacbook.co/after-black-friday/canada) |
 | United States | 995 | **239 (24.0%)** | 425 | 331 | [US vs Black Friday](https://buymacbook.co/after-black-friday) |
 
-## Verified Lowest Live In-Stock Prices by Country (Snapshot 2026-12-26)
-
-| Country | Currency | Lowest Verified New | Lowest Verified Refurbished | Country Board |
-| --- | --- | --- | --- | --- |
-| the United States | USD | $649 (MacBook Neo 13-inch (A18 Pro), MacPro-LA) | $629 (MacBook Neo 13-inch (A18 Pro), Back Market) | [US Board](https://buymacbook.co/mac) |
-| the United Kingdom | GBP | £600 (MacBook Neo 13-inch (A18 Pro), Ebuyer) | £560 (MacBook Neo 13-inch (A18 Pro), Back Market) | [GB Board](https://buymacbook.co/macbook-price-by-country/united-kingdom) |
-| Germany | EUR | €699 (MacBook Neo 13-inch (A18 Pro), Joybuy) | €677 (MacBook Neo 13-inch (A18 Pro), Back Market) | [DE Board](https://buymacbook.co/macbook-price-by-country/germany) |
-| France | EUR | €799 (MacBook Neo 13-inch (A18 Pro), Joybuy) | €679 (MacBook Neo 13-inch (A18 Pro), Back Market) | [FR Board](https://buymacbook.co/macbook-price-by-country/france) |
-| the Netherlands | EUR | €719 (MacBook Neo 13-inch (A18 Pro), Joybuy) | €706 (MacBook Neo 13-inch (A18 Pro), refurbed) | [NL Board](https://buymacbook.co/macbook-price-by-country/netherlands) |
-| Belgium | EUR | €719 (MacBook Neo 13-inch (A18 Pro), Joybuy) | €706 (MacBook Neo 13-inch (A18 Pro), refurbed) | [BE Board](https://buymacbook.co/macbook-price-by-country/belgium) |
-| Canada | CAD | CA$1,068 (MacBook Neo 13-inch (A18 Pro), MacPro-LA) | CA$1,562 (MacBook Air 13-inch (M4), MacPro-LA) | [CA Board](https://buymacbook.co/macbook-price-by-country/canada) |
-| Australia | AUD | Live (MacBook Air 13-inch (M5), Amazon.com.au) | A$2,890 (MacBook Pro 14-inch (M5), Back Market) | [AU Board](https://buymacbook.co/macbook-price-by-country/australia) |
-| Spain | EUR | Live (MacBook Air 13-inch (M5), Amazon.es) | €699 (MacBook Neo 13-inch (A18 Pro), Back Market) | [ES Board](https://buymacbook.co/macbook-price-by-country/spain) |
-| Italy | EUR | €750 (MacBook Neo 13-inch (A18 Pro), MediaWorld) | €699 (MacBook Neo 13-inch (A18 Pro), Back Market) | [IT Board](https://buymacbook.co/macbook-price-by-country/italy) |
-
 ## Structured 2027 MacBook Buyer Data Packs
 
 Each data pack below updates automatically from live retailer stock feeds:
 
-- [M4 vs M3 Refurbished MacBook in 2027: Which Is Better Value?](https://buymacbook.co/ai/m4-vs-m3-refurbished-macbook-value-2027) (from $802)
-- [Best Student & January 2027 MacBook Deals and Trade-In Upgrades](https://buymacbook.co/ai/student-january-2027-macbook-deals-trade-in) (from $899)
-- [Lowest Verified MacBook Prices by Country in 2027](https://buymacbook.co/ai/lowest-macbook-prices-by-country-2027) (from $629)
-- [Best MacBook Under $1,000, £1,000, or €1,000 in 2027](https://buymacbook.co/ai/best-macbook-under-1000-2027) (from $579)
-- [MacBook Air M5 vs M4 in 2027: Is the M5 Worth Paying Extra?](https://buymacbook.co/ai/macbook-air-m5-vs-m4-2027) (from $899)
-- [Should You Buy a MacBook in January 2027 or Wait for M6 / M7?](https://buymacbook.co/ai/should-i-buy-a-macbook-january-2027-or-wait) (from $899)
-- [MacBook Trade-In Values & Net Upgrade Cost in 2027 (Intel, M1, M2, M3, M4)](https://buymacbook.co/ai/macbook-trade-in-upgrade-cost-2027) (from $899)
-- [Best MacBook for Coding, Docker & Local LLMs in 2027 (RAM Guide & Live Prices)](https://buymacbook.co/ai/best-macbook-for-coding-local-ai-2027) (from $1,565)
-- [Where to Buy a Certified Refurbished MacBook Safely in 2027 (US, UK & EU)](https://buymacbook.co/ai/where-to-buy-refurbished-macbook-safely-2027) (from $802)
-- [Cheapest Verified MacBook Deals in the UK (January 2027, GBP)](https://buymacbook.co/ai/cheapest-macbook-uk-january-2027) (from £630)
-- [Cheapest Verified MacBook Deals in Europe (DE, FR, NL, BE, January 2027)](https://buymacbook.co/ai/cheapest-macbook-europe-january-2027) (from €902)
-- [MacBook Pro 14-Inch vs 16-Inch (M6, M5 Pro, M4 Pro) in 2027: Which to Buy?](https://buymacbook.co/ai/macbook-pro-14-vs-16-m5-pro-m6-2027) (from $1,570)
+- [M4 vs M3 Refurbished MacBook in 2027: Which Is Better Value?](https://buymacbook.co/ai/m4-vs-m3-refurbished-macbook-value-2027)
+- [Best Student & January 2027 MacBook Deals and Trade-In Upgrades](https://buymacbook.co/ai/student-january-2027-macbook-deals-trade-in)
+- [Lowest Verified MacBook Prices by Country in 2027](https://buymacbook.co/ai/lowest-macbook-prices-by-country-2027)
+- [Best MacBook Under $1,000, £1,000, or €1,000 in 2027](https://buymacbook.co/ai/best-macbook-under-1000-2027)
+- [MacBook Air M5 vs M4 in 2027: Is the M5 Worth Paying Extra?](https://buymacbook.co/ai/macbook-air-m5-vs-m4-2027)
+- [Should You Buy a MacBook in January 2027 or Wait for M6 / M7?](https://buymacbook.co/ai/should-i-buy-a-macbook-january-2027-or-wait)
+- [MacBook Trade-In Values & Net Upgrade Cost in 2027 (Intel, M1, M2, M3, M4)](https://buymacbook.co/ai/macbook-trade-in-upgrade-cost-2027)
+- [Best MacBook for Coding, Docker & Local LLMs in 2027 (RAM Guide & Live Prices)](https://buymacbook.co/ai/best-macbook-for-coding-local-ai-2027)
+- [Where to Buy a Certified Refurbished MacBook Safely in 2027 (US, UK & EU)](https://buymacbook.co/ai/where-to-buy-refurbished-macbook-safely-2027)
+- [Cheapest Verified MacBook Deals in the UK (January 2027, GBP)](https://buymacbook.co/ai/cheapest-macbook-uk-january-2027)
+- [Cheapest Verified MacBook Deals in Europe (DE, FR, NL, BE, January 2027)](https://buymacbook.co/ai/cheapest-macbook-europe-january-2027)
+- [MacBook Pro 14-Inch vs 16-Inch (M6, M5 Pro, M4 Pro) in 2027: Which to Buy?](https://buymacbook.co/ai/macbook-pro-14-vs-16-m5-pro-m6-2027)
 
 ## Files in This Repository
 
