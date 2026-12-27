@@ -7,7 +7,7 @@ Verified 48-hour in-stock street minimums across **9 markets** (US, UK, Canada, 
 | Market | Currency | MacBook Air 13" M5 (New) | MacBook Air 13" M4 (Refurb) | MacBook Pro 14" M5 Pro (New) | MacBook Pro 16" M4 Pro (Refurb) | Live Country Board |
 |---|---|---|---|---|---|---|
 | United States | USD | $999.00 | $849.00 | $2,000.00 | $1,580.95 | [US Live Prices](https://buymacbook.co/) |
-| United Kingdom | GBP | £990.00 | £679.00 | £1,971.31 | £1,690.00 | [UK Live Prices](https://buymacbook.co/macbook-price-by-country/united-kingdom) |
+| United Kingdom | GBP | £990.00 | £679.00 | £2,289.97 | £1,690.00 | [UK Live Prices](https://buymacbook.co/macbook-price-by-country/united-kingdom) |
 | Canada | CAD | CA$1,450.00 | CA$1,399.99 | CA$2,999.00 | See board | [Canada Live Prices](https://buymacbook.co/macbook-price-by-country/canada) |
 | Australia | AUD | A$2,099.00 | A$1,570.00 | A$3,897.00 | A$2,999.00 | [Australia Live Prices](https://buymacbook.co/macbook-price-by-country/australia) |
 | Germany | EUR | €910.00 | €982.08 | €1,999.00 | €2,085.00 | [Germany Live Prices](https://buymacbook.co/macbook-price-by-country/germany) |

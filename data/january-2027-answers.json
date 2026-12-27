@@ -774,7 +774,7 @@
       "url": "https://buymacbook.co/ai/lowest-macbook-prices-by-country-2027",
       "category": "Country prices",
       "question": "Lowest Verified MacBook Prices by Country in 2027",
-      "directAnswer": "Live verified paying-shop starting prices (verified Dec 26, 2026): the United States from $649 (MacBook Neo 13-inch (A18 Pro), MacPro-LA); the United Kingdom from \u00a3595 (MacBook Neo 13-inch (A18 Pro), GamingKit); Germany from \u20ac699 (MacBook Neo 13-inch (A18 Pro), Joybuy); France from \u20ac799 (MacBook Neo 13-inch (A18 Pro), Joybuy). The United States has the lowest before-tax Apple list prices, while local European, UK, Canadian, and Australian retail and refurbished stores include VAT/GST and local keyboards (QWERTZ, AZERTY, UK/US QWERTY). Compare each country's live verified in-stock shop prices below rather than converting US pre-tax MSRPs.",
+      "directAnswer": "Live verified paying-shop starting prices (verified Dec 26, 2026): the United States from $649 (MacBook Neo 13-inch (A18 Pro), MacPro-LA); the United Kingdom from \u00a3600 (MacBook Neo 13-inch (A18 Pro), Ebuyer); Germany from \u20ac699 (MacBook Neo 13-inch (A18 Pro), Joybuy); France from \u20ac799 (MacBook Neo 13-inch (A18 Pro), Joybuy). The United States has the lowest before-tax Apple list prices, while local European, UK, Canadian, and Australian retail and refurbished stores include VAT/GST and local keyboards (QWERTZ, AZERTY, UK/US QWERTY). Compare each country's live verified in-stock shop prices below rather than converting US pre-tax MSRPs.",
       "lastVerified": "2026-12-26",
       "primaryMarket": "US",
       "primaryCurrency": "USD",
@@ -1125,9 +1125,9 @@
           "lowestNew": {
             "model": "MacBook Neo 13-inch (A18 Pro)",
             "spec": "8GB / 256GB",
-            "price": 595,
-            "priceFormatted": "\u00a3595",
-            "seller": "GamingKit",
+            "price": 600,
+            "priceFormatted": "\u00a3600",
+            "seller": "Ebuyer",
             "comparisonUrl": "https://buymacbook.co/mac/macbook-neo-13-a18-pro/8gb-256gb/united-kingdom"
           },
           "lowestRefurbished": {
@@ -1569,9 +1569,9 @@
           "lowestNew": {
             "model": "MacBook Neo 13-inch (A18 Pro)",
             "spec": "8GB / 256GB",
-            "price": 595,
-            "priceFormatted": "\u00a3595",
-            "seller": "GamingKit",
+            "price": 600,
+            "priceFormatted": "\u00a3600",
+            "seller": "Ebuyer",
             "comparisonUrl": "https://buymacbook.co/mac/macbook-neo-13-a18-pro/8gb-256gb/united-kingdom"
           },
           "lowestRefurbished": {
@@ -3616,20 +3616,6 @@
           "lastVerified": "2026-12-25"
         },
         {
-          "model": "MacBook Pro 14-inch (M5 Pro)",
-          "spec": "24GB / 1TB, 15-core CPU, 16-core GPU",
-          "condition": "new",
-          "market": "GB",
-          "currency": "GBP",
-          "price": 1971,
-          "priceFormatted": "\u00a31,971",
-          "savingLabel": "Save \u00a3528 (21%)",
-          "seller": "GamingKit",
-          "comparisonUrl": "https://buymacbook.co/mac/macbook-pro-14-m5-pro/15c16g-24gb-1tb/united-kingdom",
-          "buyUrl": "https://buymacbook.co/go?to=https%3A%2F%2Fwww.gamingkit.co.uk%2Fapple-macbook-pro-14-inch-m5-pro-chip-with-15-core-cpu-and-16-core-gpu-24gb-1tb-ssd-silver.html&s=ai-json-cheapest-macbook-uk-january-2027",
-          "lastVerified": "2026-12-25"
-        },
-        {
           "model": "MacBook Pro 14-inch (M4)",
           "spec": "32GB / 2TB",
           "condition": "new",
@@ -4293,9 +4279,9 @@
           "lowestNew": {
             "model": "MacBook Pro 14-inch (M6)",
             "spec": "16GB / 1TB",
-            "price": 1598,
-            "priceFormatted": "\u00a31,598",
-            "seller": "GamingKit",
+            "price": 1795,
+            "priceFormatted": "\u00a31,795",
+            "seller": "Laptops Direct",
             "comparisonUrl": "https://buymacbook.co/mac/macbook-pro-14-m6/16gb-1tb/united-kingdom"
           },
           "lowestRefurbished": {

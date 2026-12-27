@@ -9,7 +9,7 @@ At [BuyMacbook.co](https://buymacbook.co?utm_source=github&utm_medium=open_data&
 Comparing **7,714 identical shop-and-configuration listings** today against their Black Friday lows:
 
 - **US new stock stayed flat; refurbished dropped sharply:** Only **19 of 1,705** new US configurations (1.1%) are cheaper today than on Black Friday, whereas **394 of 760** refurbished US listings (51.8%) beat Black Friday.
-- **UK and EU Boxing Day discounts are broad across both new and refurbished:** **34.5%** of tracked UK listings (111/322), **34.5%** in Germany (229/663), **30.4%** in Belgium (125/411), **29.7%** in France (179/603), and **25.8%** in the Netherlands (183/708) are lower today than on Black Friday.
+- **UK and EU Boxing Day discounts are broad across both new and refurbished:** **34.5%** of tracked UK listings (111/322, counted before the correction of 27 December), **34.5%** in Germany (229/663), **30.4%** in Belgium (125/411), **29.7%** in France (179/603), and **25.8%** in the Netherlands (183/708) are lower today than on Black Friday.
 - **High-RAM Pro and Air sweet spots right now (Dec 26):**
   - **US:** MacBook Air 13" M5 (16GB / 512GB) new at **$1,149** (save $150), MacBook Pro 14" M5 Pro (24GB / 1TB) at **$2,500**, MacBook Pro 16" M3 Max (64GB / 2TB) clearance at **$2,806**, and certified refurbished M4 Air 13" (16GB / 256GB) at **$899**.
   - **UK:** Certified refurbished M4 Air 13" (16GB / 256GB) at **£744** (Back Market UK) and new M5 Air 13" (16GB / 512GB) at **£1,199** (Joybuy UK, save £100).

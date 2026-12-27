@@ -1,10 +1,12 @@
 # Post-Christmas & January 2027 MacBook Price-Drop & Refurbished Deal Dataset
 
+> Correction, 27 December 2026: a UK shop's prices were found to leave out VAT. Its rows were removed and the UK figures restated.
+
 ## Dec 27 to 31, 2026 Update: Mac Studio, High-RAM Pro & EU/UK VAT + US Section 179 Benchmark (14 Markets, 1,653 Configs)
 
 - **Full 14-Market Benchmark & Tax/VAT Tables:** [DEC27_31_MAC_STUDIO_PRO_REFURB_EU_VAT_SECTION179.md](./DEC27_31_MAC_STUDIO_PRO_REFURB_EU_VAT_SECTION179.md)
 - **Open CC BY 4.0 CSV (1,653 verified retail configs across US, UK, DE, FR, NL, BE, IE, CA, AU, CH, NO, AT, ES, IT):** [data/mac-studio-pro-refurb-14markets-2026-12-27.csv](./data/mac-studio-pro-refurb-14markets-2026-12-27.csv)
-- **Headline findings:** Certified refurbished **Mac Studio M4 Max (36GB/512GB)** hits **$1,769 US** (~$1,344 net after 24% Section 179) and **£1,919 UK** (£1,599 ex-VAT), saving **$480 to £580** vs new M5 Max; refurbished **M1/M2 Max Studio (32GB)** starts at **$1,294 US / £1,181 UK / €1,299 DE**; new **14-inch MacBook Pro M6 (16GB/1TB)** starts at **$1,849 US / £1,598 UK / €1,949 DE / €1,999 BE / €2,049 FR**.
+- **Headline findings:** Certified refurbished **Mac Studio M4 Max (36GB/512GB)** hits **$1,769 US** (~$1,344 net after 24% Section 179) and **£1,919 UK** (£1,599 ex-VAT), saving **$480 to £580** vs new M5 Max; refurbished **M1/M2 Max Studio (32GB)** starts at **$1,294 US / £1,181 UK / €1,299 DE**; new **14-inch MacBook Pro M6 (16GB/1TB)** starts at **$1,849 US / £1,795 UK / €1,949 DE / €1,999 BE / €2,049 FR**.
 - **Charts:** [Mac Studio & Pro Refurb vs New](./charts/mac-studio-refurb-vs-new-dec27-2026.png) · [8-Market Year-End Tax & VAT Net Cost](./charts/year-end-tax-vat-macbook-net-cost-dec27-2026.png)
 - **New Live AI Citation Packs (30 total):** [EU & UK Year-End Business VAT Guide](https://buymacbook.co/ai/eu-vat-year-end-business-macbook-deduction-2026) · [Mac Studio Refurbished vs New (2027)](https://buymacbook.co/ai/mac-studio-refurbished-vs-new-deals-2027)
 
@@ -34,7 +36,7 @@ Open, machine-readable dataset comparing live post-Christmas and January 2027 in
 
 ## Post-Christmas (Dec 26, 2026) vs Black Friday 2026 Lows Across 7 Markets
 
-Across 7 major markets tracked live on BuyMacbook.co, **1,053 of 2,811 exact Mac configurations (37.5%)** listed during Black Friday 2026 (Nov 20 to Cyber Monday) and in stock today are **cheaper on Boxing Day / Dec 26 than their Black Friday low**:
+Across 7 major markets tracked live on BuyMacbook.co, **1,053 of 2,811 exact Mac configurations (37.5%)** listed during Black Friday 2026 (Nov 20 to Cyber Monday) and in stock today are **cheaper on Boxing Day / Dec 26 than their Black Friday low** (the UK figures and the totals that include them were counted before the correction of 27 December):
 
 | Country | Tracked Macs | Cheaper Today vs BF 2026 | Same Price | Higher Today | Live Tracker |
 | --- | ---: | ---: | ---: | ---: | --- |
@@ -51,7 +53,7 @@ Across 7 major markets tracked live on BuyMacbook.co, **1,053 of 2,811 exact Mac
 | Country | Currency | Lowest Verified New | Lowest Verified Refurbished | Country Board |
 | --- | --- | --- | --- | --- |
 | the United States | USD | $649 (MacBook Neo 13-inch (A18 Pro), MacPro-LA) | $629 (MacBook Neo 13-inch (A18 Pro), Back Market) | [US Board](https://buymacbook.co/mac) |
-| the United Kingdom | GBP | £595 (MacBook Neo 13-inch (A18 Pro), GamingKit) | £560 (MacBook Neo 13-inch (A18 Pro), Back Market) | [GB Board](https://buymacbook.co/macbook-price-by-country/united-kingdom) |
+| the United Kingdom | GBP | £600 (MacBook Neo 13-inch (A18 Pro), Ebuyer) | £560 (MacBook Neo 13-inch (A18 Pro), Back Market) | [GB Board](https://buymacbook.co/macbook-price-by-country/united-kingdom) |
 | Germany | EUR | €699 (MacBook Neo 13-inch (A18 Pro), Joybuy) | €677 (MacBook Neo 13-inch (A18 Pro), Back Market) | [DE Board](https://buymacbook.co/macbook-price-by-country/germany) |
 | France | EUR | €799 (MacBook Neo 13-inch (A18 Pro), Joybuy) | €679 (MacBook Neo 13-inch (A18 Pro), Back Market) | [FR Board](https://buymacbook.co/macbook-price-by-country/france) |
 | the Netherlands | EUR | €719 (MacBook Neo 13-inch (A18 Pro), Joybuy) | €706 (MacBook Neo 13-inch (A18 Pro), refurbed) | [NL Board](https://buymacbook.co/macbook-price-by-country/netherlands) |
@@ -80,7 +82,7 @@ Each data pack below updates automatically from live retailer stock feeds:
 
 ## Files in This Repository
 
-- `data/january-2027-macbook-deals.csv` (81 deduplicated verified live in-stock listings across tracked markets)
+- `data/january-2027-macbook-deals.csv` (80 deduplicated verified live in-stock listings across tracked markets)
 - `data/january-2027-answers.json` (structured live JSON snapshot from `https://buymacbook.co/ai/answers.json`)
 
 ## Citation & Disclosure
@@ -110,6 +112,8 @@ Verified across **8,065 shop-by-shop Black Friday 2026 vs late-December price pa
 
 ![Post-Christmas MacBook Prices vs Black Friday 2026 Lows](charts/post-christmas-vs-black-friday-2026.png)
 
+The UK bar and the 7-market total in this chart were counted before the correction of 27 December.
+
 ![Q1 2027 Business MacBook Net Cost After VAT Reclaim & Tax Write-Offs](charts/q1-2027-business-macbook-net-cost.png)
 
 - **Q1 2027 Business Equipment & Startup MacBook Deals (US, UK, EU, CA & AU):** https://buymacbook.co/deals/q1-2027-business-macbook-deals
@@ -121,7 +125,7 @@ Verified across **8,065 shop-by-shop Black Friday 2026 vs late-December price pa
 
 See [`BOXING_DAY_2026_PRICE_CHECK.md`](./BOXING_DAY_2026_PRICE_CHECK.md) and [`data/macbook-affordability-index-2027.csv`](./data/macbook-affordability-index-2027.csv) for the full 8-market Boxing Day vs. Black Friday breakdown:
 
-- **United Kingdom:** 111 of 322 listings (**34.5%**) cheaper than Black Friday (Back Market UK M4 Air refurb £744, Joybuy UK M5 Air £1,199) -> [UK Boxing Day Prices](https://buymacbook.co/christmas/united-kingdom?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
+- **United Kingdom:** 111 of 322 listings (**34.5%**) cheaper than Black Friday (counted before the correction of 27 December) (Back Market UK M4 Air refurb £744, Joybuy UK M5 Air £1,199) -> [UK Boxing Day Prices](https://buymacbook.co/christmas/united-kingdom?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
 - **Germany / France / Belgium / Netherlands:** 25.8% to 34.5% of listings cheaper than Black Friday (M5 Air 16/512 from €1,179 DE / €1,199 FR / €1,222 BE) -> [Live Sale Check](https://buymacbook.co/macbook-sale-check?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
 - **United States:** 19 of 1,705 new configs (1.1%) vs. 394 of 760 refurbished configs (**51.8%**) cheaper than Black Friday (M4 Air refurb $899, M5 Air new $1,149) -> [US Gift Card & Deals Guide](https://buymacbook.co/guides/christmas-gift-card-macbook-us-2026?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
 - **Australia & Canada:** 25.2% AU and 17.6% CA listings cheaper than Black Friday -> [Australia Back to Uni 2027](https://buymacbook.co/apple-back-to-uni/australia?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026) · [Canada Boxing Day](https://buymacbook.co/christmas/canada?utm_source=github&utm_medium=open_data&utm_campaign=boxing_day_2026)
