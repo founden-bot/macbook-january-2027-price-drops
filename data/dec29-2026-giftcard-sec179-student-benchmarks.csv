@@ -1,0 +1,30 @@
+date,market,model,config,condition,lowest_price,currency,seller,buymacbook_url
+2026-12-29,US,MacBook Air 15-inch M4,16GB/256GB,new,1199,USD,MelroseMAC,https://buymacbook.co/mac/macbook-air-15-m4
+2026-12-29,US,MacBook Air 15-inch M4,16GB/256GB,refurbished,771.96,USD,Wisetek Market,https://buymacbook.co/mac/macbook-air-15-m4
+2026-12-29,US,MacBook Air 13-inch M4,16GB/256GB,new,999,USD,Mike's Tech Shop,https://buymacbook.co/mac/macbook-air-13-m4
+2026-12-29,US,MacBook Air 13-inch M4,16GB/256GB,refurbished,899,USD,iPowerResale,https://buymacbook.co/mac/macbook-air-13-m4
+2026-12-29,US,MacBook Air 13-inch M5,16GB/512GB,new,1099,USD,Amazon,https://buymacbook.co/deals/macbook-air-m5-deals
+2026-12-29,US,MacBook Air 13-inch M5,16GB/512GB,refurbished,1029,USD,iPowerResale,https://buymacbook.co/deals/macbook-air-m5-deals
+2026-12-29,US,MacBook Air 13-inch M5,24GB/1TB,new,1499,USD,B&H Photo,https://buymacbook.co/deals/macbook-air-m5-deals
+2026-12-29,US,MacBook Air 13-inch M5,24GB/1TB,refurbished,1299.99,USD,ItsWorthMore,https://buymacbook.co/deals/macbook-air-m5-deals
+2026-12-29,US,MacBook Pro 14-inch M4 Pro,24GB/512GB,new,1999,USD,Amazon,https://buymacbook.co/macbook-price-by-country/united-states
+2026-12-29,US,MacBook Pro 14-inch M4 Pro,24GB/512GB,refurbished,1339.49,USD,Wisetek Market,https://buymacbook.co/macbook-price-by-country/united-states
+2026-12-29,US,MacBook Pro 14-inch M4 Pro,48GB/1TB,new,2599,USD,MelroseMAC,https://buymacbook.co/macbook-price-by-country/united-states
+2026-12-29,US,MacBook Pro 14-inch M4 Pro,48GB/1TB,refurbished,1989.99,USD,ItsWorthMore,https://buymacbook.co/macbook-price-by-country/united-states
+2026-12-29,US,MacBook Pro 14-inch M5 Pro,24GB/1TB,new,2199.99,USD,Micro Center,https://buymacbook.co/deals/macbook-pro-14-m5-pro-deals
+2026-12-29,US,MacBook Pro 14-inch M5 Pro,24GB/1TB,refurbished,1899,USD,Techable,https://buymacbook.co/deals/macbook-pro-14-m5-pro-deals
+2026-12-29,US,MacBook Pro 14-inch M6,16GB/1TB,new,1849,USD,Amazon,https://buymacbook.co/deals/macbook-pro-14-m6-deals
+2026-12-29,US,MacBook Pro 14-inch M6,24GB/1TB,new,2049,USD,Amazon,https://buymacbook.co/deals/macbook-pro-14-m6-deals
+2026-12-29,US,MacBook Pro 16-inch M4 Max,36GB/1TB,new,3199,USD,Amazon,https://buymacbook.co/macbook-price-by-country/united-states
+2026-12-29,US,MacBook Pro 16-inch M4 Max,36GB/1TB,refurbished,2270.49,USD,Wisetek Market,https://buymacbook.co/macbook-price-by-country/united-states
+2026-12-29,US,Mac mini M6,16GB/256GB,new,699.99,USD,Micro Center,https://buymacbook.co/deals/mac-mini-m6-deals
+2026-12-29,GB,MacBook Air 13-inch M4,16GB/256GB,new,963.25,GBP,PCHUB.UK,https://buymacbook.co/macbook-price-by-country/united-kingdom
+2026-12-29,GB,MacBook Air 13-inch M4,16GB/256GB,refurbished,744.15,GBP,Back Market,https://buymacbook.co/macbook-price-by-country/united-kingdom
+2026-12-29,GB,MacBook Air 13-inch M5,16GB/512GB,new,1149.99,GBP,Zextons,https://buymacbook.co/macbook-price-by-country/united-kingdom
+2026-12-29,DE,MacBook Air 13-inch M5,16GB/512GB,new,1159,EUR,Coolblue,https://buymacbook.co/macbook-price-by-country/germany
+2026-12-29,DE,MacBook Air 13-inch M4,16GB/256GB,refurbished,982.08,EUR,Back Market,https://buymacbook.co/macbook-price-by-country/germany
+2026-12-29,NL,MacBook Air 13-inch M4,16GB/256GB,new,915.49,EUR,CAPS,https://buymacbook.co/macbook-price-by-country/netherlands
+2026-12-29,CA,MacBook Air 13-inch M5,16GB/512GB,open-box,1349.99,CAD,openbox.ca,https://buymacbook.co/macbook-price-by-country/canada
+2026-12-29,CA,MacBook Air 13-inch M5,16GB/512GB,new,1549.99,CAD,openbox.ca,https://buymacbook.co/macbook-price-by-country/canada
+2026-12-29,AU,MacBook Air 13-inch M5,16GB/512GB,refurbished,1799,AUD,MacFixit,https://buymacbook.co/macbook-price-by-country/australia
+2026-12-29,AU,MacBook Air 13-inch M5,16GB/512GB,new,2099,AUD,Harvey Norman,https://buymacbook.co/macbook-price-by-country/australia
