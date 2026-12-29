@@ -1,5 +1,11 @@
 # MacBook prices, January 2027: what a new MacBook costs in 16 countries, and how prices moved since Black Friday
 
+## What fits your January budget?
+
+[Download the MacBook purchase planner for Excel](https://github.com/founden-bot/macbook-january-2027-price-drops/releases/download/v2026.12.29/BuyMacbook-planner-January-2027.xlsx) · [December 29 prices and notes](https://github.com/founden-bot/macbook-january-2027-price-drops/releases/tag/v2026.12.29)
+
+Choose the student, team or gift card tab. Change the shaded cells to compare two checkout totals, allow for books or split a budget across several laptops. The ten laptop quotes are dated examples from the US, UK, Germany, France and the Netherlands. Each links to current local prices. The gift card examples use hypothetical amounts.
+
 ## Cheapest new MacBook and MacBook Air today, by country (27 December 2026)
 
 The lowest price of a new one at the shops BuyMacbook.co reads in each country, Apple's own store included. Amazon's own prices are not in this table. Prices change daily: the page in the last column has the current one.
