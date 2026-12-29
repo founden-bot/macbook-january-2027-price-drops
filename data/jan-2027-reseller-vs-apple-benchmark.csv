@@ -1,0 +1,58 @@
+market,model,ram_gb,storage_gb,condition,retailer,currency,live_price,apple_list_price,savings,savings_pct,checked_date
+US,"MacBook Air 13-inch (M5)",16,1024,new,"MacPro-LA",USD,1399,1599,200,13,2026-12-29
+US,"MacBook Air 13-inch (M5)",16,512,new,"MacPro-LA",USD,1149,1299,150,12,2026-12-29
+US,"MacBook Pro 16-inch (M5 Pro)",24,2048,new,"MacPro-LA",USD,3199,3499,300,9,2026-12-29
+US,"MacBook Neo 13-inch (A18 Pro)",8,256,new,"MacPro-LA",USD,649,699,50,7,2026-12-29
+US,"MacBook Air 15-inch (M5)",16,1024,refurbished,"Back Market",USD,1333,1799,466,26,2026-12-29
+US,"MacBook Pro 16-inch (M5 Max)",48,2048,open-box,"VIP Outlet",USD,3700,4999,1299,26,2026-12-29
+US,"MacBook Pro 14-inch (M5 Pro)",24,1024,refurbished,"Techable",USD,1899,2499,600,24,2026-12-28
+US,"MacBook Air 13-inch (M5)",16,1024,refurbished,"Back Market",USD,1238,1599,361,23,2026-12-28
+GB,"MacBook Pro 16-inch (M5 Max)",36,8192,new,"IT-Supplies",GBP,5854.24,7399,1544.76,21,2026-12-29
+GB,"MacBook Pro 16-inch (M5 Max)",36,8192,new,"PCHUB.UK",GBP,5854.24,7399,1544.76,21,2026-12-29
+GB,"MacBook Pro 16-inch (M5 Pro)",24,2048,new,"IT-Supplies",GBP,2788.4,3499,710.6,20,2026-12-29
+GB,"MacBook Pro 16-inch (M5 Pro)",24,2048,new,"PCHUB.UK",GBP,2788.4,3499,710.6,20,2026-12-29
+GB,"MacBook Pro 16-inch (M5 Max)",36,2048,refurbished,"Back Market",GBP,3129,4399,1270,29,2026-12-29
+GB,"MacBook Neo 13-inch (A18 Pro)",8,512,refurbished,"Back Market",GBP,629,799,170,21,2026-12-29
+GB,"MacBook Pro 16-inch (M5 Pro)",24,1024,refurbished,"Back Market",GBP,2355.99,2999,643.01,21,2026-12-28
+GB,"MacBook Air 13-inch (M5)",16,512,refurbished,"Back Market",GBP,1059,1299,240,18,2026-12-29
+DE,"MacBook Air 13-inch (M5)",16,1024,new,"Joybuy",EUR,1299,1729,430,25,2026-12-29
+DE,"MacBook Air 13-inch (M5)",16,1024,new,"Coolblue",EUR,1399,1729,330,19,2026-12-28
+DE,"MacBook Air 15-inch (M5)",16,1024,new,"Coolblue",EUR,1649,2029,380,19,2026-12-28
+DE,"MacBook Pro 14-inch (M5 Pro)",24,2048,new,"Coolblue",EUR,2999,3699,700,19,2026-12-28
+DE,"MacBook Pro 16-inch (M5 Max)",48,2048,refurbished,"refurbed",EUR,4220,5699,1479,26,2026-12-29
+DE,"MacBook Pro 16-inch (M5 Max)",48,2048,refurbished,"Back Market",EUR,4499,5699,1200,21,2026-12-29
+DE,"MacBook Neo 13-inch (A18 Pro)",8,512,refurbished,"Back Market",EUR,715,899,184,20,2026-12-29
+DE,"MacBook Pro 16-inch (M5 Pro)",24,1024,refurbished,"refurbed",EUR,2770,3399,629,19,2026-12-29
+NL,"MacBook Pro 14-inch (M5 Pro)",24,2048,new,"Coolblue",EUR,2999,3749,750,20,2026-12-28
+NL,"MacBook Air 13-inch (M5)",16,512,new,"Coolblue",EUR,1249,1429,180,13,2026-12-28
+NL,"MacBook Air 13-inch (M5)",24,1024,new,"Coolblue",EUR,1729,1979,250,13,2026-12-29
+NL,"MacBook Pro 16-inch (M5 Max)",36,2048,new,"Coolblue",EUR,4499,5149,650,13,2026-12-28
+NL,"MacBook Pro 16-inch (M5 Max)",48,2048,refurbished,"refurbed",EUR,4220,5749,1529,27,2026-12-29
+NL,"MacBook Pro 16-inch (M5 Pro)",24,1024,refurbished,"refurbed",EUR,2770,3449,679,20,2026-12-29
+NL,"MacBook Pro 16-inch (M5 Pro)",48,1024,refurbished,"Back Market",EUR,3267,4109,842,20,2026-12-29
+NL,"MacBook Air 15-inch (M5)",16,1024,open-box,"Coolblue",EUR,1665,2059,394,19,2026-12-29
+FR,"MacBook Air 15-inch (M5)",16,1024,new,"Joybuy",EUR,1691.68,2029,337.32,17,2026-12-29
+FR,"MacBook Air 13-inch (M5)",16,1024,new,"Joybuy",EUR,1453,1729,276,16,2026-12-29
+FR,"MacBook Air 13-inch (M5)",16,512,new,"Joybuy",EUR,1199,1399,200,14,2026-12-29
+FR,"MacBook Air 13-inch (M5)",24,1024,new,"Joybuy",EUR,1673,1949,276,14,2026-12-29
+FR,"MacBook Pro 16-inch (M5 Pro)",48,1024,refurbished,"Back Market",EUR,3267,4059,792,20,2026-12-29
+FR,"MacBook Pro 16-inch (M5 Max)",48,2048,refurbished,"refurbed",EUR,4599,5699,1100,19,2026-12-29
+FR,"MacBook Neo 13-inch (A18 Pro)",8,512,refurbished,"Back Market",EUR,735,899,164,18,2026-12-29
+FR,"MacBook Air 13-inch (M5)",16,512,refurbished,"Back Market",EUR,1150,1399,249,18,2026-12-27
+BE,"MacBook Air 13-inch (M5)",16,512,new,"Vanden Borre",EUR,1199,1429,230,16,2026-11-25
+BE,"MacBook Air 13-inch (M5)",24,1024,new,"Coolblue",EUR,1659,1979,320,16,2026-12-28
+BE,"MacBook Air 13-inch (M5)",16,1024,new,"Coolblue",EUR,1489,1759,270,15,2026-12-28
+BE,"MacBook Air 13-inch (M5)",16,1024,new,"Vanden Borre",EUR,1499,1759,260,15,2026-12-29
+BE,"MacBook Pro 14-inch (M5 Pro)",24,2048,open-box,"Coolblue",EUR,2880,3749,869,23,2026-12-29
+BE,"MacBook Pro 16-inch OLED (M5 Pro)",24,1024,open-box,"Coolblue",EUR,3150,3949,799,20,2026-12-29
+BE,"MacBook Pro 16-inch (M5 Pro)",48,1024,refurbished,"Back Market",EUR,3267,4109,842,20,2026-12-29
+BE,"MacBook Air 13-inch (M5)",16,512,refurbished,"Back Market",EUR,1170,1429,259,18,2026-12-28
+ES,"MacBook Pro 14-inch (M5 Max)",36,2048,new,"Zona Épica",EUR,3699,4849,1150,24,2026-12-29
+ES,"MacBook Pro 14-inch (M6)",24,1024,new,"Zona Épica",EUR,1999,2549,550,22,2026-12-29
+ES,"MacBook Pro 16-inch (M5 Max)",36,2048,new,"Zona Épica",EUR,3999,5149,1150,22,2026-12-29
+ES,"MacBook Pro 16-inch OLED (M5 Max)",48,2048,new,"Zona Épica",EUR,4899,6249,1350,22,2026-12-29
+ES,"MacBook Pro 16-inch (M5 Max)",48,2048,refurbished,"refurbed",EUR,4220,5749,1529,27,2026-12-29
+ES,"MacBook Pro 16-inch (M5 Pro)",24,1024,refurbished,"refurbed",EUR,2770,3449,679,20,2026-12-29
+ES,"MacBook Neo 13-inch (A18 Pro)",8,512,refurbished,"Back Market",EUR,735,899,164,18,2026-12-29
+ES,"MacBook Air 13-inch (M5)",16,512,refurbished,"Back Market",EUR,1199,1429,230,16,2026-12-26
+AU,"MacBook Air 13-inch (M5)",32,4096,refurbished,"Back Market",AUD,4100,5399,1299,24,2026-12-29
