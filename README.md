@@ -1,5 +1,12 @@
 # MacBook prices, January 2027: what a new MacBook costs in 16 countries, and how prices moved since Black Friday
 
+## Dec 30, 2026 Back-to-Work, Gift-Card & Refurbished Check (10 Countries)
+
+Fresh live prices captured December 30, 2026 across 10 markets (`US`, `UK`, `DE`, `NL`, `FR`, `BE`, `IE`, `ES`, `IT`, `AU`) for holiday gift-card spenders, Q1 2027 small-business budgets, and Spring 2027 students:
+- **Full write-up**: [DEC_30_2026_BACK_TO_WORK_AND_NEW_YEAR_RESELLERS.md](./DEC_30_2026_BACK_TO_WORK_AND_NEW_YEAR_RESELLERS.md)
+- **Machine-readable CSV**: [data/dec30-2026-back-to-work-refurbished-deals.csv](./data/dec30-2026-back-to-work-refurbished-deals.csv)
+- **Live pages**: [New Year 2027 MacBook Deals](https://buymacbook.co/deals/new-year-macbook-deals) | [Q1 2027 Small Business MacBook Deals](https://buymacbook.co/deals/q1-2027-business-macbook-deals) | [Spring 2027 Student MacBook Deals](https://buymacbook.co/deals/student-winter-semester-macbook-deals) | [Refurbished vs Retail Savings](https://buymacbook.co/deals/refurbished-vs-retail)
+
 ## What fits your January budget?
 
 [Download the MacBook purchase planner for Excel](https://github.com/founden-bot/macbook-january-2027-price-drops/releases/download/v2026.12.29/BuyMacbook-planner-January-2027.xlsx) · [December 29 prices and notes](https://github.com/founden-bot/macbook-january-2027-price-drops/releases/tag/v2026.12.29)
