@@ -1,0 +1,30 @@
+date,market,country,model,specs,condition,reseller,currency,price_local,price_usd,comparison_url
+2026-12-30,US,United States,MacBook Air 13-inch (M4),16GB / 256GB,refurbished,Back Market,USD,917,917,https://buymacbook.co/mac/macbook-air-13-m4
+2026-12-30,US,United States,MacBook Air 13-inch (M5),16GB / 512GB,refurbished,Back Market,USD,1078,1078,https://buymacbook.co/mac/macbook-air-13-m5
+2026-12-30,US,United States,MacBook Air 15-inch (M5),16GB / 512GB,refurbished,Back Market,USD,1217,1217,https://buymacbook.co/mac/macbook-air-15-m5
+2026-12-30,US,United States,MacBook Pro 14-inch (M5),16GB / 512GB,refurbished,Back Market,USD,1598,1598,https://buymacbook.co/mac/macbook-pro-14-m5
+2026-12-30,US,United States,MacBook Pro 14-inch (M4 Pro),24GB / 512GB,refurbished,Back Market,USD,1638,1638,https://buymacbook.co/mac/macbook-pro-14-m4-pro
+2026-12-30,US,United States,MacBook Pro 16-inch (M4 Pro),24GB / 512GB,refurbished,Back Market,USD,1818,1818,https://buymacbook.co/mac/macbook-pro-16-m4-pro
+2026-12-30,US,United States,MacBook Pro 14-inch (M5 Pro),24GB / 1TB,refurbished,Mac of All Trades,USD,2156,2156,https://buymacbook.co/mac/macbook-pro-14-m5-pro
+2026-12-30,GB,United Kingdom,MacBook Air 13-inch (M4),16GB / 256GB,refurbished,Back Market UK,GBP,744.15,951.10,https://buymacbook.co/macbook-price-by-country/united-kingdom
+2026-12-30,GB,United Kingdom,MacBook Air 13-inch (M5),16GB / 512GB,refurbished,Back Market UK,GBP,1059,1353.51,https://buymacbook.co/macbook-price-by-country/united-kingdom
+2026-12-30,GB,United Kingdom,MacBook Air 13-inch (M5),16GB / 512GB,new,Joybuy UK,GBP,1199,1532.44,https://buymacbook.co/christmas/united-kingdom
+2026-12-30,GB,United Kingdom,MacBook Air 15-inch (M5),16GB / 512GB,new,Joybuy UK,GBP,1349,1724.16,https://buymacbook.co/christmas/united-kingdom
+2026-12-30,GB,United Kingdom,MacBook Pro 14-inch (M4 Pro),24GB / 512GB,refurbished,Back Market UK,GBP,1549,1979.78,https://buymacbook.co/macbook-price-by-country/united-kingdom
+2026-12-30,DE,Germany,MacBook Air 13-inch (M4),16GB / 256GB,refurbished,Back Market DE,EUR,982.08,1050.33,https://buymacbook.co/macbook-price-by-country/germany
+2026-12-30,DE,Germany,MacBook Air 13-inch (M5),16GB / 512GB,new,Joybuy DE,EUR,1139,1216.11,https://buymacbook.co/christmas/germany
+2026-12-30,DE,Germany,MacBook Air 13-inch (M5),16GB / 512GB,new,Coolblue DE,EUR,1159,1237.46,https://buymacbook.co/christmas/germany
+2026-12-30,DE,Germany,MacBook Air 13-inch (M5),16GB / 512GB,new,MacTrade DE,EUR,1226.65,1309.69,https://buymacbook.co/christmas/germany
+2026-12-30,NL,Netherlands,MacBook Air 13-inch (M4),16GB / 256GB,refurbished,refurbed NL,EUR,1035.55,1105.66,https://buymacbook.co/macbook-price-by-country/netherlands
+2026-12-30,NL,Netherlands,MacBook Air 13-inch (M5),16GB / 512GB,open-box,Coolblue NL,EUR,1187,1267.36,https://buymacbook.co/christmas/netherlands
+2026-12-30,NL,Netherlands,MacBook Air 13-inch (M5),16GB / 512GB,new,Coolblue NL,EUR,1249,1333.56,https://buymacbook.co/christmas/netherlands
+2026-12-30,FR,France,MacBook Air 13-inch (M4),16GB / 256GB,refurbished,refurbed FR,EUR,1035.55,1105.66,https://buymacbook.co/macbook-price-by-country/france
+2026-12-30,FR,France,MacBook Air 13-inch (M5),16GB / 512GB,refurbished,Back Market FR,EUR,1186,1266.29,https://buymacbook.co/christmas/france
+2026-12-30,FR,France,MacBook Air 13-inch (M5),16GB / 512GB,new,Joybuy FR,EUR,1199,1280.17,https://buymacbook.co/christmas/france
+2026-12-30,BE,Belgium,MacBook Air 13-inch (M5),16GB / 512GB,open-box,Coolblue BE,EUR,1206,1287.65,https://buymacbook.co/christmas/belgium
+2026-12-30,BE,Belgium,MacBook Air 13-inch (M5),16GB / 512GB,new,Vanden Borre BE,EUR,1222,1304.73,https://buymacbook.co/christmas/belgium
+2026-12-30,IE,Ireland,MacBook Air 13-inch (M4),16GB / 256GB,refurbished,refurbed IE,EUR,1035.55,1105.66,https://buymacbook.co/macbook-price-by-country/ireland
+2026-12-30,ES,Spain,MacBook Air 13-inch (M5),16GB / 512GB,refurbished,Back Market ES,EUR,1199,1280.17,https://buymacbook.co/macbook-price-by-country/spain
+2026-12-30,IT,Italy,MacBook Air 13-inch (M5),16GB / 512GB,refurbished,Back Market IT,EUR,1299,1386.94,https://buymacbook.co/macbook-price-by-country/italy
+2026-12-30,IT,Italy,MacBook Air 13-inch (M5),16GB / 512GB,new,MediaWorld IT,EUR,1399,1493.71,https://buymacbook.co/macbook-price-by-country/italy
+2026-12-30,AU,Australia,MacBook Pro 14-inch (M5),16GB / 4TB,refurbished,Back Market AU,AUD,2700,1755.23,https://buymacbook.co/macbook-price-by-country/australia
