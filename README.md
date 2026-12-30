@@ -1,5 +1,15 @@
 # MacBook prices, January 2027: what a new MacBook costs in 16 countries, and how prices moved since Black Friday
 
+<!-- DEC30-NEW-YEAR-RESELLERS-START -->
+## Latest Update (December 30, 2026): 11,809 Live Non-Amazon & Certified Refurbished MacBook Offers Across 10 Markets
+
+![BuyMacbook.co New Year 2027 10-Country Specialist Reseller Benchmark](charts/new-year-2027-10-country-resellers.png)
+
+- **Full 10-Country Reseller Guide & Live Links**: [NEW_YEAR_2027_10_COUNTRY_RESELLER_DEALS.md](NEW_YEAR_2027_10_COUNTRY_RESELLER_DEALS.md) | [Release v2026.12.30-new-year-resellers](https://github.com/founden-bot/macbook-january-2027-price-drops/releases/tag/v2026.12.30-new-year-resellers) | [Summary CSV](data/new-year-2027-reseller-summary-dec30.csv)
+- **Live Hourly Hubs**: [US New Year Deals](https://buymacbook.co/deals/new-year-macbook-deals?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers) | [Spring Semester 2027 Students](https://buymacbook.co/deals/student-winter-semester-macbook-deals?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers) | [UK Refurbished & New](https://buymacbook.co/for/refurbished-deals/united-kingdom?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers) | [Germany](https://buymacbook.co/for/refurbished-deals/germany?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers) | [France](https://buymacbook.co/for/refurbished-deals/france?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers) | [Netherlands](https://buymacbook.co/for/refurbished-deals/netherlands?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers) | [Belgium](https://buymacbook.co/for/refurbished-deals/belgium?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers) | [Spain](https://buymacbook.co/for/refurbished-deals/spain?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers) | [Italy](https://buymacbook.co/for/refurbished-deals/italy?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers) | [Canada](https://buymacbook.co/for/new-year-deals/canada?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers) | [Australia](https://buymacbook.co/for/new-year-deals/australia?utm_source=github&utm_medium=readme&utm_campaign=new_year_2027_resellers)
+<!-- DEC30-NEW-YEAR-RESELLERS-END -->
+
+
 ## Dec 30, 2026 Back-to-Work, Gift-Card & Refurbished Check (10 Countries)
 
 Fresh live prices captured December 30, 2026 across 10 markets (`US`, `UK`, `DE`, `NL`, `FR`, `BE`, `IE`, `ES`, `IT`, `AU`) for holiday gift-card spenders, Q1 2027 small-business budgets, and Spring 2027 students:
