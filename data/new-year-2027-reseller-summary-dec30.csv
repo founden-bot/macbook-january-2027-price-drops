@@ -1,0 +1,245 @@
+verified_utc,market,seller_name,condition,model_slug,chip,ram_gb,storage_gb,currency,price,price_usd,comparison_url
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-air-13-m1,M1,8,256,AUD,699,454.41,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-pro-13-m1,M1,8,256,AUD,800.12,520.15,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-air-13-m2,M2,8,256,AUD,975,633.83,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-pro-13-m2,M2,8,256,AUD,1049,681.94,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T06:13:30Z,AU,Back Market,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,AUD,1315,855.69,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,AUD,1369,889.97,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-air-13-m3,M3,8,512,AUD,1599,1039.49,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T06:13:30Z,AU,Back Market,refurbished,macbook-pro-14-m3,M3,8,512,AUD,1649,1073.03,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-pro-14-m2-pro,M2 Pro,16,512,AUD,1899,1234.51,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T06:13:30Z,AU,Back Market,refurbished,macbook-pro-16-m2-pro,M2 Pro,16,1024,AUD,1950,1268.9,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T06:13:30Z,AU,Back Market,refurbished,macbook-pro-16-m1-max,M1 Max,32,1024,AUD,2049,1333.32,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-pro-14-m1-max,M1 Max,32,1024,AUD,2250,1462.69,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-pro-14-m5,M5,16,4096,AUD,2700,1755.23,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-pro-14-m3-max,M3 Max,36,1024,AUD,3680,2392.31,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-air-13-m5,M5,32,4096,AUD,4100,2665.35,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-pro-16-m2-max,M2 Max,32,1024,AUD,4200,2730.36,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-pro-16-m3-pro,M3 Pro,36,2048,AUD,4500,2925.38,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T00:17:09Z,AU,Back Market,refurbished,macbook-pro-16-m4-max,M4 Max,48,1024,AUD,5800,3770.49,https://buymacbook.co/for/new-year-deals/australia
+2026-12-30T06:13:30Z,AU,Back Market,refurbished,macbook-pro-16-m3-max,M3 Max,96,1024,AUD,6900,4489.95,https://buymacbook.co/for/new-year-deals/australia
+2026-12-29T02:52:30Z,BE,refurbed,refurbished,macbook-air-13-m1,M1,8,256,EUR,449,480.21,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-28T21:07:11Z,BE,refurbed,refurbished,macbook-pro-13-m1,M1,8,256,EUR,469,501.6,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T10:24:48Z,BE,Back Market,refurbished,macbook-air-13-m1,M1,8,512,EUR,489,522.11,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T07:38:18Z,BE,Back Market,refurbished,macbook-pro-13-m1,M1,8,512,EUR,644.99,689.82,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T05:38:17Z,BE,Back Market,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,705,754,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-28T21:07:11Z,BE,refurbed,refurbished,macbook-pro-13-m2,M2,8,256,EUR,709,758.28,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-30T03:05:44Z,BE,Coolblue,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,719,767.68,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-30T01:05:53Z,BE,Vanden Borre,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,719,767.68,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-30T01:50:52Z,BE,Joybuy,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,719,767.68,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-28T21:07:11Z,BE,refurbed,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,725.99,776.45,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-28T21:07:11Z,BE,refurbed,refurbished,macbook-air-13-m2,M2,8,256,EUR,760.01,812.83,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-30T03:50:45Z,BE,Coolblue,open-box,macbook-neo-13-a18-pro,A18 Pro,8,512,EUR,837,893.66,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T16:38:56Z,BE,Back Market,refurbished,macbook-pro-13-m2,M2,8,256,EUR,843,900.07,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-28T21:07:11Z,BE,refurbed,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,EUR,909.99,973.23,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-28T14:52:30Z,BE,refurbed,refurbished,macbook-air-13-m3,M3,8,256,EUR,917.99,981.79,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T05:38:17Z,BE,Back Market,refurbished,macbook-air-15-m2,M2,8,256,EUR,919,982.87,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T07:52:30Z,BE,refurbed,refurbished,macbook-air-15-m2,M2,8,256,EUR,948.99,1014.94,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T05:38:17Z,BE,Back Market,refurbished,macbook-air-13-m2,M2,8,256,EUR,949,1014.96,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T14:23:06Z,BE,Back Market,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,EUR,964,1029.26,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-28T12:25:47Z,BE,Back Market,refurbished,macbook-air-13-m3,M3,8,256,EUR,979,1047.04,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-30T02:26:51Z,BE,Back Market,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,985,1051.68,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-28T21:07:11Z,BE,refurbed,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,989.45,1058.22,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T12:38:17Z,BE,Back Market,refurbished,macbook-air-15-m3,M3,8,256,EUR,1057,1128.56,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T02:52:30Z,BE,refurbed,refurbished,macbook-air-15-m3,M3,8,256,EUR,1094,1170.03,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-29T02:52:30Z,BE,refurbed,refurbished,macbook-air-13-m4,M4,16,256,EUR,1109.99,1187.13,https://buymacbook.co/for/refurbished-deals/belgium
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-pro-13-m1,M1,8,512,CAD,991,690.61,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,new,macbook-neo-13-a18-pro,A18 Pro,8,256,CAD,1073,747.76,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-pro-13-m2,M2,8,256,CAD,1156,805.6,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-air-13-m2,M2,8,256,CAD,1156,805.6,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-pro-14-m1-pro,M1 Pro,32,512,CAD,1437,1001.43,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-air-13-m4,M4,16,256,CAD,1569,1093.42,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,CAD,1652,1151.26,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,open-box,macbook-air-13-m5,M5,16,512,CAD,1900,1324.08,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,new,macbook-air-13-m5,M5,16,512,CAD,1900,1324.08,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,open-box,macbook-air-15-m4,M4,16,256,CAD,1900,1324.08,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-pro-14-m2-pro,M2 Pro,16,512,CAD,1982,1381.23,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,new,macbook-pro-14-m1-pro,M1 Pro,16,512,CAD,1982,1381.23,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,open-box,macbook-air-15-m5,M5,16,512,CAD,2065,1439.07,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-pro-14-m3-pro,M3 Pro,18,512,CAD,2148,1496.91,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-air-15-m4,M4,24,512,CAD,2148,1496.91,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-pro-16-m1-max,M1 Max,32,1024,CAD,2197,1531.06,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-air-15-m3,M3,24,2048,CAD,2230,1554.06,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-pro-14-m1-max,M1 Max,32,2048,CAD,2230,1554.06,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,new,macbook-air-15-m5,M5,16,512,CAD,2313,1611.9,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-air-15-m5,M5,16,512,CAD,2313,1611.9,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-pro-16-m2-pro,M2 Pro,32,1024,CAD,2396,1669.74,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,open-box,macbook-pro-14-m3-pro,M3 Pro,18,512,CAD,2528,1761.73,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,open-box,macbook-pro-14-m5,M5,16,1024,CAD,2643,1841.87,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,open-box,macbook-pro-14-m4,M4,24,1024,CAD,2643,1841.87,https://buymacbook.co/for/new-year-deals/canada
+2026-12-30T01:50:56Z,CA,MacPro-LA,refurbished,macbook-pro-16-m3-pro,M3 Pro,18,512,CAD,2809,1957.55,https://buymacbook.co/for/new-year-deals/canada
+2026-12-29T23:51:10Z,DE,refurbed,refurbished,macbook-air-13-m1,M1,8,512,EUR,425.92,454.75,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T00:15:49Z,DE,Back Market,refurbished,macbook-air-13-m1,M1,8,512,EUR,450.22,480.7,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T00:15:49Z,DE,Back Market,refurbished,macbook-pro-13-m1,M1,8,256,EUR,513.81,548.59,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T07:51:10Z,DE,refurbed,refurbished,macbook-pro-13-m1,M1,8,256,EUR,525.22,559.99,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T00:15:49Z,DE,Back Market,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,666,711.09,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-29T23:51:10Z,DE,refurbed,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,679,724.97,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T07:51:10Z,DE,refurbed,refurbished,macbook-pro-13-m2,M2,8,256,EUR,687.87,733.41,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-29T22:06:28Z,DE,MacTrade,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,692.85,739.76,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T01:05:46Z,DE,Joybuy,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,699,746.32,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T04:05:45Z,DE,Coolblue,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,699,746.32,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T06:50:49Z,DE,Shifter,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,711,758.07,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T00:15:49Z,DE,Back Market,refurbished,macbook-air-13-m2,M2,8,256,EUR,727,776.22,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T04:50:44Z,DE,Coolblue,open-box,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,727.95,777.23,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T00:15:49Z,DE,Back Market,refurbished,macbook-pro-13-m2,M2,8,256,EUR,769.99,822.12,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T03:51:11Z,DE,refurbed,refurbished,macbook-air-13-m2,M2,8,256,EUR,801.99,856.28,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T00:15:49Z,DE,Back Market,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,1024,EUR,809.3,864.09,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T00:15:49Z,DE,Back Market,refurbished,macbook-air-15-m2,M2,8,256,EUR,827.71,883.75,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T00:15:49Z,DE,Back Market,refurbished,macbook-air-13-m3,M3,8,256,EUR,859.99,918.21,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-29T15:07:10Z,DE,refurbed,refurbished,macbook-air-15-m2,M2,8,256,EUR,903,964.13,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T00:15:49Z,DE,Back Market,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,913,974.81,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-29T15:07:10Z,DE,refurbed,refurbished,macbook-air-13-m3,M3,8,256,EUR,924.99,987.61,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-29T23:51:10Z,DE,refurbed,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,EUR,941.99,1005.76,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-29T15:07:10Z,DE,refurbed,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,978.93,1045.2,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T00:15:49Z,DE,Back Market,refurbished,macbook-air-13-m4,M4,16,256,EUR,999.75,1067.43,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-29T23:51:10Z,DE,refurbed,refurbished,macbook-air-13-m4,M4,16,256,EUR,1022.55,1091.78,https://buymacbook.co/for/refurbished-deals/germany
+2026-12-30T06:51:12Z,ES,refurbed,refurbished,macbook-air-13-m1,M1,8,512,EUR,434.52,463.29,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-air-13-m1,M1,8,512,EUR,443.39,473.41,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-29T13:51:11Z,ES,refurbed,refurbished,macbook-pro-13-m1,M1,8,256,EUR,464.22,495.65,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-pro-13-m1,M1,8,256,EUR,510,544.53,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T06:51:12Z,ES,refurbed,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,699,745.27,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-29T20:50:45Z,ES,Zona Épica,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,699,746.32,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,699,746.32,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-29T13:51:11Z,ES,refurbed,refurbished,macbook-pro-13-m2,M2,8,256,EUR,701.77,749.28,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-pro-13-m2,M2,8,256,EUR,716.09,764.57,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-air-13-m2,M2,8,256,EUR,739.86,789.95,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:51:11Z,ES,refurbed,refurbished,macbook-air-13-m2,M2,8,256,EUR,760.21,811.68,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-air-15-m2,M2,8,256,EUR,849,906.48,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-air-13-m3,M3,8,256,EUR,866.99,925.69,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,EUR,869,927.83,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-29T20:51:10Z,ES,refurbed,refurbished,macbook-air-15-m2,M2,8,256,EUR,922,984.42,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T06:51:12Z,ES,refurbed,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,EUR,939,1001.16,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,972,1037.8,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T06:51:12Z,ES,refurbed,refurbished,macbook-air-13-m3,M3,8,256,EUR,985.81,1051.07,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-29T20:51:10Z,ES,refurbed,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,998.71,1066.32,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-air-13-m4,M4,16,256,EUR,1036.99,1107.19,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T06:51:12Z,ES,refurbed,refurbished,macbook-air-13-m4,M4,16,256,EUR,1088,1160.03,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-29T20:51:10Z,ES,refurbed,refurbished,macbook-air-15-m3,M3,8,256,EUR,1104.99,1179.8,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-air-15-m3,M3,8,256,EUR,1105,1179.81,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-29T20:50:45Z,ES,Zona Épica,new,macbook-air-13-m5,M5,16,512,EUR,1141.99,1219.3,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-30T00:16:31Z,ES,Back Market,refurbished,macbook-pro-14-m2-pro,M2 Pro,16,512,EUR,1160.49,1239.06,https://buymacbook.co/for/refurbished-deals/spain
+2026-12-29T17:07:11Z,FR,refurbed,refurbished,macbook-air-13-m1,M1,8,512,EUR,430.22,459.35,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-air-13-m1,M1,8,512,EUR,439,468.72,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T18:07:10Z,FR,refurbed,refurbished,macbook-pro-13-m1,M1,8,256,EUR,499.99,533.84,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-pro-13-m1,M1,8,256,EUR,510,544.53,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T17:07:11Z,FR,refurbed,refurbished,macbook-pro-13-m2,M2,8,256,EUR,694.82,741.86,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,699,746.32,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-pro-13-m2,M2,8,256,EUR,709,757,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T18:07:10Z,FR,refurbed,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,724,773.01,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T18:07:10Z,FR,refurbed,refurbished,macbook-air-13-m2,M2,8,256,EUR,740.29,790.41,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-air-13-m2,M2,8,256,EUR,744,794.37,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,EUR,755,806.11,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T22:05:46Z,FR,Joybuy,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,798.99,853.08,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T17:07:11Z,FR,refurbed,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,806.89,861.52,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,808.26,862.98,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-air-15-m2,M2,8,256,EUR,849,906.48,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-air-13-m3,M3,8,256,EUR,853.99,911.81,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T17:07:11Z,FR,refurbed,refurbished,macbook-air-13-m3,M3,8,256,EUR,878,937.44,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T18:07:10Z,FR,refurbed,refurbished,macbook-air-15-m2,M2,8,256,EUR,903,964.13,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T17:07:11Z,FR,refurbed,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,EUR,919.99,982.27,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T19:07:11Z,FR,refurbed,refurbished,macbook-air-13-m4,M4,16,256,EUR,1035.55,1105.66,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-air-13-m4,M4,16,256,EUR,1036.99,1107.19,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-air-15-m3,M3,8,256,EUR,1037,1107.2,https://buymacbook.co/for/refurbished-deals/france
+2026-12-29T19:07:11Z,FR,refurbed,refurbished,macbook-air-15-m3,M3,8,256,EUR,1073,1145.64,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:05Z,FR,Back Market,refurbished,macbook-pro-14-m2-pro,M2 Pro,16,512,EUR,1149,1226.79,https://buymacbook.co/for/refurbished-deals/france
+2026-12-28T18:09:36Z,FR,Back Market,refurbished,macbook-pro-14-m3,M3,8,512,EUR,1149,1228.86,https://buymacbook.co/for/refurbished-deals/france
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-air-13-m1,M1,8,256,GBP,321.56,410.99,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-pro-13-m1,M1,8,256,GBP,379.99,485.67,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:52:30Z,GB,refurbed,refurbished,macbook-air-13-m1,M1,8,256,GBP,386.61,494.13,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:05:47Z,GB,Laptops Direct,refurbished,macbook-air-13-m1,M1,8,256,GBP,469.97,600.67,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:52:30Z,GB,refurbed,refurbished,macbook-pro-13-m1,M1,8,256,GBP,495,632.66,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:05:47Z,GB,Laptops Direct,refurbished,macbook-pro-13-m1,M1,8,256,GBP,529.97,677.36,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-pro-13-m2,M2,8,256,GBP,549,701.68,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,GBP,579,740.02,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-air-13-m2,M2,8,256,GBP,616,787.31,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-air-13-m3,M3,8,256,GBP,630.39,805.7,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-air-15-m2,M2,8,512,GBP,637,814.15,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:52:30Z,GB,refurbed,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,GBP,647.1,827.06,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T20:50:45Z,GB,Joybuy,new,macbook-neo-13-a18-pro,A18 Pro,8,256,GBP,649,829.49,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:52:30Z,GB,refurbed,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,GBP,650,830.77,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:52:30Z,GB,refurbed,refurbished,macbook-air-13-m2,M2,8,256,GBP,664.99,849.92,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:05:47Z,GB,Laptops Direct,new,macbook-neo-13-a18-pro,A18 Pro,8,256,GBP,669.97,856.29,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:52:30Z,GB,refurbed,refurbished,macbook-pro-13-m2,M2,8,256,GBP,685.68,876.37,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T05:05:49Z,GB,IT-Supplies,new,macbook-neo-13-a18-pro,A18 Pro,8,256,GBP,686.62,877.57,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T00:44:40Z,GB,PCHUB.UK,new,macbook-neo-13-a18-pro,A18 Pro,8,256,GBP,688.02,878.95,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,1024,GBP,709.26,906.51,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:52:30Z,GB,refurbed,refurbished,macbook-air-15-m2,M2,8,256,GBP,732,935.57,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-air-13-m4,M4,16,256,GBP,744.15,951.1,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,1024,GBP,749,957.3,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:15Z,GB,Back Market,refurbished,macbook-air-15-m3,M3,8,256,GBP,774,989.25,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-29T17:52:30Z,GB,refurbed,refurbished,macbook-air-13-m3,M3,8,256,GBP,829.99,1060.81,https://buymacbook.co/for/refurbished-deals/united-kingdom
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-air-13-m1,M1,8,512,EUR,416.44,444.63,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T08:07:11Z,IT,refurbed,refurbished,macbook-air-13-m1,M1,8,512,EUR,438.82,467.87,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-pro-13-m1,M1,8,256,EUR,479.4,511.86,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T08:07:11Z,IT,refurbed,refurbished,macbook-pro-13-m1,M1,8,256,EUR,524.99,559.74,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,699,746.32,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T08:07:11Z,IT,refurbed,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,708.99,755.93,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-pro-13-m2,M2,8,256,EUR,723.18,772.14,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-air-13-m2,M2,8,256,EUR,727.99,777.27,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T08:07:11Z,IT,refurbed,refurbished,macbook-pro-13-m2,M2,8,256,EUR,732.99,781.51,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T08:07:11Z,IT,refurbed,refurbished,macbook-air-13-m2,M2,8,256,EUR,740.99,790.04,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-air-15-m2,M2,8,256,EUR,789.57,843.02,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T01:05:46Z,IT,MediaWorld,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,799,853.09,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,1024,EUR,833.82,890.27,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-air-13-m3,M3,8,256,EUR,865.99,924.62,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T08:07:11Z,IT,refurbed,refurbished,macbook-air-15-m2,M2,8,256,EUR,879.99,938.25,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,927,989.76,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T08:07:11Z,IT,refurbed,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,EUR,936.99,999.02,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T08:07:11Z,IT,refurbed,refurbished,macbook-air-13-m3,M3,8,256,EUR,991.99,1057.66,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T08:07:11Z,IT,refurbed,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,1008.6,1075.37,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-air-13-m4,M4,16,256,EUR,1031.37,1101.19,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T08:07:11Z,IT,refurbed,refurbished,macbook-air-13-m4,M4,16,256,EUR,1036.99,1105.64,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-air-15-m3,M3,16,512,EUR,1052,1123.22,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-29T18:51:11Z,IT,refurbed,refurbished,macbook-air-15-m3,M3,8,256,EUR,1084.99,1158.44,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-pro-14-m2-pro,M2 Pro,16,512,EUR,1089.94,1163.73,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-30T00:16:45Z,IT,Back Market,refurbished,macbook-pro-14-m3,M3,8,512,EUR,1165.83,1244.76,https://buymacbook.co/for/refurbished-deals/italy
+2026-12-29T20:52:30Z,NL,refurbed,refurbished,macbook-air-13-m1,M1,8,512,EUR,434.52,463.94,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T21:07:11Z,NL,refurbed,refurbished,macbook-pro-13-m1,M1,8,256,EUR,494.99,528.5,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-30T07:12:03Z,NL,Back Market,refurbished,macbook-air-13-m1,M1,8,128,EUR,502.9,536.19,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T15:11:23Z,NL,Back Market,refurbished,macbook-pro-13-m1,M1,8,512,EUR,575,613.93,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T07:52:12Z,NL,Refurbished.nl,refurbished,macbook-air-13-m1,M1,8,128,EUR,649.9,695.07,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T20:52:30Z,NL,refurbed,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,699,746.32,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T20:52:30Z,NL,refurbed,refurbished,macbook-pro-13-m2,M2,8,256,EUR,701.77,749.28,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-30T01:50:51Z,NL,Joybuy,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,719,767.68,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-30T02:06:12Z,NL,Coolblue,new,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,719,767.68,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-30T02:50:46Z,NL,Coolblue,refurbished,macbook-air-13-m1,M1,8,256,EUR,719,767.68,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T22:07:24Z,NL,refurbed,refurbished,macbook-air-13-m2,M2,8,256,EUR,729.99,779.41,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T08:07:12Z,NL,Refurbished.nl,refurbished,macbook-pro-13-m1,M1,8,256,EUR,733.32,784.29,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-30T07:12:03Z,NL,Back Market,refurbished,macbook-air-13-m2,M2,8,256,EUR,744.99,794.31,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-30T07:12:03Z,NL,Back Market,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,EUR,763,813.51,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T22:27:14Z,NL,Back Market,refurbished,macbook-pro-13-m2,M2,8,256,EUR,822,877.65,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T07:52:12Z,NL,Refurbished.nl,refurbished,macbook-air-13-m2,M2,8,256,EUR,829,886.62,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T22:07:24Z,NL,refurbed,refurbished,macbook-air-15-m2,M2,8,256,EUR,903,964.13,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-30T03:44:57Z,NL,Back Market,refurbished,macbook-air-15-m2,M2,8,256,EUR,933,996.16,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-30T04:10:19Z,NL,Back Market,refurbished,macbook-air-13-m3,M3,8,256,EUR,933,996.16,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T20:52:30Z,NL,refurbed,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,EUR,933.99,997.22,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T20:44:51Z,NL,Back Market,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,1024,EUR,949.24,1013.5,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T21:52:30Z,NL,refurbed,refurbished,macbook-air-13-m3,M3,8,256,EUR,969.99,1035.66,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T22:07:24Z,NL,refurbed,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,EUR,998.71,1066.32,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-30T00:10:46Z,NL,Back Market,refurbished,macbook-air-15-m3,M3,8,256,EUR,999,1066.63,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-29T08:52:15Z,NL,Refurbished.nl,refurbished,macbook-pro-13-m2,M2,8,256,EUR,1029,1100.52,https://buymacbook.co/for/refurbished-deals/netherlands
+2026-12-30T00:15:41Z,US,Back Market,refurbished,macbook-air-13-m1,M1,8,128,USD,401,401,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-29T12:51:14Z,US,Mac of All Trades,refurbished,macbook-air-13-m1,M1,8,256,USD,434,434,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T00:15:41Z,US,Back Market,refurbished,macbook-pro-13-m1,M1,8,256,USD,484,484,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T00:15:41Z,US,Back Market,refurbished,macbook-air-13-m2,M2,8,256,USD,579,579,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T06:31:50Z,US,MacPro-LA,refurbished,macbook-pro-13-m1,M1,8,512,USD,599,599,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-29T19:31:55Z,US,Techable,refurbished,macbook-air-13-m2,M2,16,256,USD,649,649,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T06:31:50Z,US,MacPro-LA,new,macbook-neo-13-a18-pro,A18 Pro,8,256,USD,649,649,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T00:15:41Z,US,Back Market,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,USD,649,649,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-29T12:51:14Z,US,Mac of All Trades,refurbished,macbook-air-13-m2,M2,8,512,USD,664,664,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T04:22:29Z,US,Back Market,refurbished,macbook-neo-13-a18-pro,A18 Pro,8,256,USD,675,675,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T00:15:41Z,US,Back Market,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,USD,682,682,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-29T12:51:14Z,US,Mac of All Trades,refurbished,macbook-pro-14-m1-pro,M1 Pro,16,512,USD,686,686,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T00:15:41Z,US,Back Market,refurbished,macbook-air-15-m2,M2,8,256,USD,695,695,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T06:31:50Z,US,MacPro-LA,refurbished,macbook-pro-13-m2,M2,8,256,USD,699,699,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T06:31:50Z,US,MacPro-LA,refurbished,macbook-air-13-m2,M2,8,256,USD,699,699,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T03:56:54Z,US,Back Market,refurbished,macbook-pro-13-m2,M2,8,256,USD,721,721,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-29T12:51:14Z,US,Mac of All Trades,refurbished,macbook-pro-16-m1-pro,M1 Pro,16,512,USD,769,769,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-29T12:51:14Z,US,Mac of All Trades,refurbished,macbook-pro-13-m2,M2,8,256,USD,781,781,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T00:15:41Z,US,Back Market,refurbished,macbook-pro-14-m3,M3,8,512,USD,835,835,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T00:15:41Z,US,Back Market,refurbished,macbook-pro-14-m2-pro,M2 Pro,16,512,USD,856.99,856.99,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T00:15:41Z,US,Back Market,refurbished,macbook-air-13-m3,M3,8,256,USD,858,858,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-29T04:58:46Z,US,Back Market,refurbished,macbook-air-15-m3,M3,8,256,USD,869,869,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T06:31:50Z,US,MacPro-LA,refurbished,macbook-pro-14-m1-pro,M1 Pro,32,512,USD,869,869,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-30T00:15:41Z,US,Back Market,refurbished,macbook-pro-16-m1-max,M1 Max,32,512,USD,899,899,https://buymacbook.co/deals/new-year-macbook-deals
+2026-12-29T12:51:14Z,US,Mac of All Trades,refurbished,macbook-air-15-m3,M3,16,512,USD,908,908,https://buymacbook.co/deals/new-year-macbook-deals
