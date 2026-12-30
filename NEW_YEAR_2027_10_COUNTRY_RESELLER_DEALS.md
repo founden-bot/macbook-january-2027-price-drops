@@ -28,3 +28,12 @@ Open CC BY 4.0 dataset of **11,809 live in-stock specialist and certified refurb
 ## Files
 - `macbook-new-year-2027-reseller-prices-dec30.csv`: 11,809 live in-stock specialist offers verified December 30, 2026 (`verified_utc,market,seller_name,condition,model_slug,chip,ram_gb,storage_gb,currency,price,price_usd,comparison_url`).
 - Source: [BuyMacbook.co](https://buymacbook.co/?utm_source=github&utm_medium=repo_doc&utm_campaign=new_year_2027_resellers) (CC BY 4.0).
+
+## Visual Price Cards (Dec 30, 2026)
+
+![10-Country New Year 2027 MacBook Specialist Reseller Benchmark](charts/new-year-2027-10-country-resellers.png)
+
+- [US New Year & Gift-Card MacBook Price Card](charts/us-new-year-2027-macbook-deals.png) -> [Live US Deals](https://buymacbook.co/deals/new-year-macbook-deals?utm_source=github&utm_medium=repo_doc&utm_campaign=new_year_2027_resellers)
+- [Spring Semester 2027 Student MacBook Price Card](charts/spring-semester-2027-student-macbooks.png) -> [Live Student Deals](https://buymacbook.co/deals/student-winter-semester-macbook-deals?utm_source=github&utm_medium=repo_doc&utm_campaign=new_year_2027_resellers)
+- [UK January 2027 MacBook Street Lows Card](charts/uk-january-2027-macbook-deals.png) -> [Live UK Deals](https://buymacbook.co/for/refurbished-deals/united-kingdom?utm_source=github&utm_medium=repo_doc&utm_campaign=new_year_2027_resellers)
+- [Europe Winter Sales 2027 MacBook Price Card](charts/europe-january-2027-macbook-sales.png) -> [Live EU Deals](https://buymacbook.co/for/refurbished-deals/germany?utm_source=github&utm_medium=repo_doc&utm_campaign=new_year_2027_resellers)
