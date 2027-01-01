@@ -1,5 +1,15 @@
 # MacBook prices, January 2027: what a new MacBook costs in 16 countries, and how prices moved since Black Friday
 
+## New (Jan 2, 2027): 29-Model Local AI on Apple Silicon Benchmark & Live 7-Market Stock
+
+- **Full benchmark & live floor table (US, UK, DE, FR, NL, CA, AU):** [`LOCAL_AI_APPLE_SILICON_BENCHMARKS_JAN_2027.md`](./LOCAL_AI_APPLE_SILICON_BENCHMARKS_JAN_2027.md)
+- **Structured CSV (29 open-weight models, primary-source measured tok/s only, zero bandwidth guesses):** [`data/local-ai-models-jan-2027.csv`](./data/local-ai-models-jan-2027.csv)
+- **Interactive Local-AI Mac Finder:** [buymacbook.co/run-ai-locally](https://buymacbook.co/run-ai-locally) | **In-Stock High-RAM Macs (36GB to 512GB):** [buymacbook.co/macs-in-stock](https://buymacbook.co/macs-in-stock) | **Mac mini vs. Mac Studio:** [buymacbook.co/mac-mini-vs-mac-studio](https://buymacbook.co/mac-mini-vs-mac-studio)
+- **Free Keyless MCP Server (`v1.6.0`, 11 tools incl. `check_local_ai_model`) for Claude Code, Cursor, VS Code & Grok:** [founden-bot/buymacbook-plugin](https://github.com/founden-bot/buymacbook-plugin)
+
+---
+
+
 <!-- DEC30-NEW-YEAR-RESELLERS-START -->
 ## Latest Update (December 30, 2026): 11,809 Live Non-Amazon & Certified Refurbished MacBook Offers Across 10 Markets
 
