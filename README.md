@@ -1,5 +1,14 @@
 # MacBook prices, January 2027: what a new MacBook costs in 16 countries, and how prices moved since Black Friday
 
+## Latest Snapshot: January 2, 2027 (Q1 Business-Refresh Ex-VAT & Spring 2027 Student Floors)
+
+- **Full report:** [`Q1_2027_STUDENT_AND_BUSINESS_REFRESH_JAN02.md`](./Q1_2027_STUDENT_AND_BUSINESS_REFRESH_JAN02.md) (Release [`v2027.01.02`](https://github.com/founden-bot/macbook-january-2027-price-drops/releases/tag/v2027.01.02))
+- **Commercial-retail CSV (2,646 configs, 10 markets, no classifieds):** [`data/q1-2027-student-business-macbook-prices-2027-01-02.csv`](./data/q1-2027-student-business-macbook-prices-2027-01-02.csv) (extracted from 49,847 live in-stock listings across 29 countries and 262 retailers on `2027-01-02T07:26Z`)
+- **Key Jan 2 headlines:** Spring 2027 16GB student refurb floors sit at **$686 US** / **£597 UK** / **€749 DE** / **€755 NL (1TB)** / **CA$950 CA**; in Germany, a new 32GB M5 Air at €1,637 (**€1,376 ex-19% VAT**) beats €1,449 margin-scheme refurbs on net company cost; in the US, refurbished 48GB 16" M4 Pro hits **$1,864**.
+- **Live interactive tools:** [Business VAT-Invoice Finder](https://buymacbook.co/for/business?utm_source=github&utm_campaign=q1_2027_business) | [Student Budget Calculator](https://buymacbook.co/tools/student-macbook-budget?utm_source=github&utm_campaign=spring2027_student) | [Q1 Business Deals](https://buymacbook.co/deals/q1-2027-business-macbook-deals?utm_source=github&utm_campaign=q1_2027_business)
+
+---
+
 ## New (Jan 2, 2027): 29-Model Local AI on Apple Silicon Benchmark & Live 7-Market Stock
 
 - **Full benchmark & live floor table (US, UK, DE, FR, NL, CA, AU):** [`LOCAL_AI_APPLE_SILICON_BENCHMARKS_JAN_2027.md`](./LOCAL_AI_APPLE_SILICON_BENCHMARKS_JAN_2027.md)
